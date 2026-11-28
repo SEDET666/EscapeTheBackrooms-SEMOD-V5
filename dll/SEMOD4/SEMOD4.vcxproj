@@ -1,0 +1,1109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals"><VCProjectVersion>17.0</VCProjectVersion><Keyword>Win32Proj</Keyword><ProjectGuid>{0B79090B-2C86-4F68-8BB9-D423E5474F04}</ProjectGuid><RootNamespace>SEMOD4</RootNamespace><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration"><ConfigurationType>DynamicLibrary</ConfigurationType><UseDebugLibraries>true</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration"><ConfigurationType>DynamicLibrary</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><WholeProgramOptimization>true</WholeProgramOptimization><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup><OutDir>$(ProjectDir)..\..\</OutDir><IntDir>$(TEMP)\SEMOD4_Build\$(Configuration)\</IntDir><TargetName>SEMOD4</TargetName><UseMultiToolTask>true</UseMultiToolTask><EnforceProcessCountAcrossBuilds>true</EnforceProcessCountAcrossBuilds><CL_MPCount Condition="'$(CL_MPCount)'==''">8</CL_MPCount><MultiProcMaxCount Condition="'$(MultiProcMaxCount)'==''">$(CL_MPCount)</MultiProcMaxCount><TrackFileAccess>false</TrackFileAccess></PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"><ClCompile><WarningLevel>Level4</WarningLevel><SDLCheck>true</SDLCheck><PreprocessorDefinitions>WIN32;_WINDOWS;WIN32_LEAN_AND_MEAN;NOMINMAX;_CRT_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;_DEBUG;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions><ConformanceMode>false</ConformanceMode><ExceptionHandling>Sync</ExceptionHandling><LanguageStandard>stdcpp20</LanguageStandard><AdditionalOptions>/utf-8 /FS /Zf /MP$(CL_MPCount) %(AdditionalOptions)</AdditionalOptions><MultiProcessorCompilation>true</MultiProcessorCompilation><ObjectFileName>$(IntDir)</ObjectFileName><ProgramDataBaseFileName>$(IntDir)SEMOD4_$(Configuration).pdb</ProgramDataBaseFileName><AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)..\ThirdParty\SDK_20261102;$(ProjectDir)..\ThirdParty\SDK_20261102\SDK;$(ProjectDir)..\ThirdParty\MinHook;$(ProjectDir)..\ThirdParty\Steam;$(ProjectDir)..\ThirdParty\EOS;$(ProjectDir)..\ThirdParty\Opus\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile><Link><SubSystem>Windows</SubSystem><GenerateDebugInformation>true</GenerateDebugInformation><AdditionalLibraryDirectories>$(ProjectDir)..\ThirdParty\MinHook;$(ProjectDir)..\ThirdParty\Steam;$(ProjectDir)..\ThirdParty\Opus\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories><AdditionalDependencies>libMinHook.x64.lib;steam_api64.lib;libopus.lib;Mfplat.lib;Mfreadwrite.lib;Mfuuid.lib;Ole32.lib;Winmm.lib;Dbghelp.lib;Psapi.lib;Bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies></Link></ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'"><ClCompile><WarningLevel>Level4</WarningLevel><FunctionLevelLinking>true</FunctionLevelLinking><IntrinsicFunctions>true</IntrinsicFunctions><SDLCheck>true</SDLCheck><PreprocessorDefinitions>WIN32;_WINDOWS;WIN32_LEAN_AND_MEAN;NOMINMAX;_CRT_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;NDEBUG;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions><ConformanceMode>false</ConformanceMode><ExceptionHandling>Sync</ExceptionHandling><LanguageStandard>stdcpp20</LanguageStandard><RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary><AdditionalOptions>/utf-8 /FS /Zf /MP$(CL_MPCount) %(AdditionalOptions)</AdditionalOptions><MultiProcessorCompilation>true</MultiProcessorCompilation><ObjectFileName>$(IntDir)</ObjectFileName><ProgramDataBaseFileName>$(IntDir)SEMOD4_$(Configuration).pdb</ProgramDataBaseFileName><AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)..\ThirdParty\SDK_20261102;$(ProjectDir)..\ThirdParty\SDK_20261102\SDK;$(ProjectDir)..\ThirdParty\MinHook;$(ProjectDir)..\ThirdParty\Steam;$(ProjectDir)..\ThirdParty\EOS;$(ProjectDir)..\ThirdParty\Opus\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile><Link><SubSystem>Windows</SubSystem><EnableCOMDATFolding>true</EnableCOMDATFolding><OptimizeReferences>true</OptimizeReferences><GenerateDebugInformation>true</GenerateDebugInformation><AdditionalLibraryDirectories>$(ProjectDir)..\ThirdParty\MinHook;$(ProjectDir)..\ThirdParty\Steam;$(ProjectDir)..\ThirdParty\Opus\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories><AdditionalDependencies>libMinHook.x64.lib;steam_api64.lib;libopus.lib;Mfplat.lib;Mfreadwrite.lib;Mfuuid.lib;Ole32.lib;Winmm.lib;Dbghelp.lib;Psapi.lib;Bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies></Link></ItemDefinitionGroup>
+  <ItemGroup><ResourceCompile Include="ReleaseVersion.rc" /></ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="NativeBridge.h"/>
+    <ClInclude Include="Console.h"/>
+    <ClInclude Include="CrashDetector.h"/>
+    <ClInclude Include="CrashGuard.h"/>
+    <ClInclude Include="ActorTickGuard.inl"/>
+    <ClInclude Include="RepNotifyGuard.inl"/>
+    <ClInclude Include="PlayerViewGuard.inl"/>
+    <ClInclude Include="BinnedAllocatorGuard.inl"/>
+    <ClInclude Include="EngineStringCopy.h"/>
+    <ClInclude Include="NativeCallStatus.h"/>
+    <ClInclude Include="SafeActorArray.h"/>
+    <ClInclude Include="DebugFunctionRegistry.h"/>
+    <ClInclude Include="GameThreadDispatcher.h"/>
+    <ClInclude Include="ScriptDispatchPolicy.h"/>
+    <ClInclude Include="FunctionHook.h"/>
+    <ClInclude Include="ScriptVmTargetResolver.h"/>
+    <ClInclude Include="ScriptVmEntryChain.h"/>
+    <ClInclude Include="ScriptVmHookLifecycle.h"/>
+    <ClInclude Include="NativeExecBinding.h"/>
+    <ClInclude Include="Hooks.h"/>
+    <ClInclude Include="AdmissionHook.h"/>
+    <ClInclude Include="AdmissionPolicy.h"/>
+    <ClInclude Include="AdmissionDispatch.h"/>
+    <ClInclude Include="AdmissionTargetResolver.h"/>
+    <ClInclude Include="GeneratedActorCardCatalog.h"/>
+    <ClInclude Include="GeneratedGodModeCatalog.h"/>
+    <ClInclude Include="GeneratedNativeManifest.h"/>
+    <ClInclude Include="NativeInvoker.h"/>
+    <ClInclude Include="NativeRuntime.h"/>
+    <ClInclude Include="AMSEObjectSupport.inl"/>
+    <ClInclude Include="AMSEReflectedProperties.inl"/>
+    <ClInclude Include="AMSEPropertySetters.inl"/>
+    <ClInclude Include="RuntimeResourceCatalog.h"/>
+    <ClInclude Include="VestLightGuard.h"/>
+    <ClInclude Include="GeneratedResourceLabels.h"/>
+    <ClInclude Include="DriveVehicleSystem.h"/>
+    <ClInclude Include="Modules.h"/>
+    <ClInclude Include="PipeServer.h"/>
+    <ClInclude Include="Protocol.h"/>
+    <ClInclude Include="SteamLobbyService.h"/>
+    <ClInclude Include="EosLobbyService.h"/>
+    <ClInclude Include="EosDeviceIdProfileHook.h"/>
+    <ClInclude Include="ShippingViewModeForce.h"/>
+    <ClInclude Include="MapChangeTransformHook.h"/>
+    <ClInclude Include="WorldResolver.h"/>
+    <ClInclude Include="VoiceMusicService.h"/>
+    <ClInclude Include="VoiceUtils.h"/>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="NativeBridge.cpp"/>
+    <ClCompile Include="AdmissionHook.cpp"/>
+    <ClCompile Include="AdmissionSteamIdentity.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ABP_BoneThief_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ABP_Explorer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ABP_FallingPlayer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ABP_ModLoader_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AC_Swimming_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AC_VineGrowth_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ActorLayerUtilities_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AdvancedSessions_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AdvancedSteamSessions_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AIC_Animation_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AIC_Faceling_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AIC_Hound_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AIC_Moth_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AIC_Roaming_Smiler_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AIC_SkinStealer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AIModule_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AndroidPermission_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AnimationSharing_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AnimBP_Doll_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AnimBP_Elevator_Lever_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AnimBP_Fish_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AnimBP_Moth_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AnimBP_Ragdoll_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AnimBP_Smiler_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AnimBP_Wheat_Faceling_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AnimGraphRuntime_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ApexDestruction_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AppleImageUtils_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AssetRegistry_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AssetTags_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AsyncLoadingScreen_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AudioCapture_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AudioMixer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AudioSynesthesia_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AugmentedReality_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\AutomationUtils_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Backrooms_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BacktraceBlueprintLibrary_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Bacteria_AIC_2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Bacteria_AIC_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Bacteria_AnimBP_2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Bacteria_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Bacteria_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Bacteria_Roaming_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Base_GM_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BasePS_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Basic.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BFL_PlatformUIData_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BI_ComputersEvents_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BinkMediaPlayer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BlockoutToolsPlugin_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BlueprintFileUtils_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Boat_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Box55_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_AimAssistComponent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_AlmondTruck_2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Ambience_Manager_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Animation_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Antize_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_AttemptToEnterLobby_Flow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Autosave_Flow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_BallProjectile_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_BasePlayerController_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Bed_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_BlockPlayerFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_BoneThief_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Breakable_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Building_WoodFence_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Camera_Screen_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Card_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Ceiling_Gate_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Checkpoint_Trigger_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ChunkActor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_CloseableInterface_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Computer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ConnectionErrorFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ControllerDisconnectionFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_CrossplayWarningFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_DaylightCycle_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Destructible_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_DismemberComponent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Dismembered_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Diving_Helmet_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_DivingHelmet_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Drawer_Base_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Drawer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_DroppedItem_AlmondWater_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_DroppedItem_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_DroppedItem_Glowstick_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_DroppedItem_Jelly_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_DroppedItem_LiquidPain_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_DroppedItem_Toy_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Elevator_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_EnergyBar_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_EULA_Flow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ExitConfirmationFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Explorer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Faceling_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_FallDamage_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_FallingPlank_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_FindSessionFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_FireworkProjectile_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Fish_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Fish_Scare_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_FL_GameSettings_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_FlareGun_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_FlareProjectile_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_FlashlightVolume_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_FluidSim_01_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_GarageDoor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Glowstick_Component_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_HostLeftSessionErrorFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Hound_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_House_Level94_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Init_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_AlmondBottle_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_AlmondWater_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_BugSpray_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_Camera_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_Chainsaw_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_Crowbar_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_Firework_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_Flashlight_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_Glowstick_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_Knife_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_PlasticBall_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_Ticket_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Item_Toy_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_item_VestLight_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ItemSpawnerAny_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_JoinWithLobbyCodeFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Juice_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_KickedFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_KickPlayerFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_LadderCamera_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_LadderManager_2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Level94_Door_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Level94Rope_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Lever_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_LightFade_Box_Fun_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_LightFade_Box_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Lighthouse_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_LightSwitch_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Liquid_Pain_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_LobbyActor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_M_ModActor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Menu_Computer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_MenuActor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ModLoader_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ModLoaderStart_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Moth_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_MothJelly_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_MyGameInstance_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_MySaveGame_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Note_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Ocean_Manager_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_OpenFirstPartyStoreFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Photo_Image_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_PlayerLogoutInGameFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Pool_Ladder_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Pool_Ladder_Transition_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Pushable_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Ragdoll_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_RefreshWaterBodies_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ReportPlayerFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Roaming_Smiler_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Rope_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Rope_Trigger_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_RopeManager_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_RopeZone_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_RowBoat_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_RSplineTool_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Scanner_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ScannerComponent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ScannerDirector_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_ServerConnectionErrorFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_SimpleFancyError_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Siren_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_SkinStealer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_SkinStealer_Level07_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_SmallDoor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Smiler_Zone_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_SpawnerManager_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Spectator_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Storm_Volume_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Thermometer_Display_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Thermometer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_TimeStampCapture_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Tunnel_CameraManager_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_UnblockPlayerFlow_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Underwater_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_VRMenu_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_WalkieTalkie_Display_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_WalkieTalkie_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_WanderingSnowAngel_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BP_Wardrobe_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPCharacter_Demo_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPFL_ChatUtilities_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPFL_ControllerSupport_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPFL_EntitySighting_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPFL_OnlineInteractions_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPFL_SaveSystem_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPFL_TelemetryUtilities_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPFL_UserPrivileges_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPFL_XP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPI_EventItem_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPI_KeyboardInteraction_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPI_PlayerList_EntryWithContextMenu_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BPI_UserInterface_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BT_CallEntitySighted_Mission_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTDecorator_CanMove_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTDecorator_IsCarrying_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTDecorator_ShouldMove_0_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTDecorator_ShouldMove_2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTDecorator_ShouldMove_Faceling_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTDecorator_ShouldMove_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTDecorator_ShouldMove_Smiler_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTDecorator_ShouldRoam_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTService_CheckVisiblePlayers_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTTask_PlaySound_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTTask_RoamLocation_Faceling_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTTask_RoamLocation_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTTask_RoamLocation_Level05_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\BTTask_Teleport_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\CableComponent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ChaosCloth_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ChaosSolverEngine_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ChaosVehicles_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ChatComponent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\CinematicCamera_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ClimbLadderSequence_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ClimbSequence_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ClothingSystemRuntimeInterface_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ClothingSystemRuntimeNv_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\CoreUObject_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\CustomMeshComponent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\DatasmithContent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\DebugLogModActor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Disguised_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\DragonIKPlugin_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\EasyVoiceChat_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\EditableMesh_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Eight_FFT_H_Ocean_Sim_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\EndCutscene_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Engine_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\EngineSettings_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ExampleLevelModActor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\EyeTracker_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Fade_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\FadeOut_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\FadeOutLevelStart_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\FieldSystemEngine_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Flaregun_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Flashlight_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Foliage_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GameEnd_UI_2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GameEnd_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GameplayCameras_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GameplayTags_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GameplayTasks_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GeometryCache_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GeometryCollectionEngine_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Glowstick_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GooglePAD_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GrabKeySequence_TPP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\GrassSpawnArea_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\HeadMountedDisplay_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Hound_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\HUD_DroppedItem_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ImageWriteQueue_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ImgMedia_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\InGame_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\INTERACTIVE_FoliageComp_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\InteractiveFoliageChunk_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\InteractiveGrassManager_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\InteractiveToolsFramework_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\InteractWithGrass_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\JumpFlood_Component2D_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Landscape_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\LevelSequence_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_DifficultySwitcher_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_GM_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_GS_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_HUD_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_JoinWithCode_Modal_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_Level_Switcher_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_LobbyCodeDisplay_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_MapSelection_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_Menu_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_Name_Box_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_PlayerController_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_PlayerController_Nebula_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_PlayerList_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_PlayerList_Item_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Lobby_Save_Switcher_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\LobbyPS_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\LocationServicesBPLibrary_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeap_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapAR_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapARPin_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapARPinInfoActor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapAudio_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapController_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapEyeTracker_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapHandMeshing_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapHandTracking_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapIdentity_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapImageTracker_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapLightEstimation_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapPlanes_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapPrivileges_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapSecureStorage_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MagicLeapSharedWorld_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MediaAssets_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MeshDescription_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MobilePatchingUtils_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ModActor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ModButtonsModActor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MotoSynth_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MovieScene_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MovieSceneCapture_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MovieSceneTracks_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MP_GameMode_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MP_GameState_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MP_Level94_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MP_PlayerController_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MP_PoolRooms_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MP_PS_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\MRMesh_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\NavigationSystem_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Niagara_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\NiagaraAnimNotifies_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\NoClip_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Old_Instance_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\OnlineSubsystem_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\OnlineSubsystemUtils_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Paper2D_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Player_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Player_Arms_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Player_Legs_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\PlayerCard_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\PlayerEQSQuery_0_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\PlayerEQSQuery_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\PlayerStats_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\PlayFab_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\PlayFabCommon_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ProceduralMeshComponent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Random_Weather_Variation_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\RenderToTextureFunctionLibrary_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Rope_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Scanner_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Scanner_Skeleton_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Scoreboard_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\ShallowWaterSimComponent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Shocked_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\SimpleScatterPlugin_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\SkinStealer_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\SmoothSyncPlugin_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Spectator_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\SplashScreen_UI_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\StaticMeshDescription_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\SubtitleTextWB_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\SubtitleWB_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\SunPosition_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Swim_AnimBP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Synthesis_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\TemplateSequence_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\TimeManagement_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Calc_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Checklist_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Checklist_Item_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Console_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Desktop_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Drag_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_EvidenceShortcut_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Gate_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_ImageViewer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Invemtory_DropItem_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Inventory_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Inventory_ItemToolTip_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Inventory_ItemToolTip_Row_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Inventory_Slot_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Inventory_SlotPanel_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_MainMenu_Button_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_MainMenu_Button_ProperFocus_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_MainMenuSocial_Button_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_MapViewer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Button_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Button_ProperFocus_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Evaluation_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Evaluation_Mission_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Evaluation_Stat_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Evaluation_XpBar_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Lobby_Button_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Lobby_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Lobby_Player_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Lobby_Switcher_Button_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Lobby_Switcher_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Lobby_TextField_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_ModeSelection_Checkbox_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_ModeSelection_Element_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_ModeSelection_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Programm_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Menu_Programm_Mission_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Sanity_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_SecurityPopup_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_ShortCut_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_SignIn_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_Textpad_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UI_TheHubStats_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Ultra_Dynamic_Sky_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Ultra_Dynamic_Weather_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Ultra_Dynamic_Weather_Interface_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\UMG_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\VariantManagerContent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\VineGrow_BP_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_AccountPicker_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_CheckableWideButton_ProperFocus_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_CheckBox_ProperFocus_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Confirmation_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_ControllerDisconnectNotification_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_ControllerScheme_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_CostumeSelector_CostumeListItem_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_CostumeSelector_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_CostumeSelector_InterfaceButton_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_CostumeSelector_PurchasableWarning_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_CreateServer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Credits_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_CreditsTitleName_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Error_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_ErrorModal_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_EULA_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_FancyConfirmationModal_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_FancyModal_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_FancyRichChoiceModal_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_FancyRichMessageModal_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_IDCard_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Input_Icon_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Intro_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_JoinServer_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Kicked_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_LoadingScreen_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Lobby_PlayerList_ContextMenu_Button_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Lobby_PlayerList_ContextMenu_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Lobby_PlayerList_Entry_CommunicationStatus_Icon_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Lobby_PlayerList_Entry_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Lobby_PlayerList_Entry_ProgressionDetails_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Lobby_PlayerList_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Lobby_PlayerList_PlayerName_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_MainMenu_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_MainMenu_ServerList_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_Map_Selection_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_NewGame_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_PlayerBlockList_Button_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_PlayerBlockList_Entry_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_PlayerBlockList_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_ReportPlayer_Modal_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_ServerButton_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_TemplateTitle_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_VersionNumber_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_VHS_Filter_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_VOIP_PlayerList_Entry_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_VOIP_PlayerList_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_VOIP_Speaker_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_VOIPAnim_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_VOIPHUD_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_VOIPIndicator_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\W_VOIPInGame_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Water_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WaterExit_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WaveFoamSimComponent_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Button_Apply_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Button_AutoSet_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Button_Close_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Button_Confirmation_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Button_LeaveGame_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Button_ResetAchievements_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Button_RestartGame_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Button_Sidebar_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Chat_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_ChatMessage_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Confirmation_PopUp_ResetAchievements_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Confirmation_PopUp_ResetSettings_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Confirmation_PopUp_SaveSettings_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Dropdown_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_FOV_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Gamma_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_KeyRemap_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_LoadingScreen_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Microphone_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_OptionSwitcher_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Sensitivity_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_SettingsItem_Text_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_SettingsPanel_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_SimpleNonModalMessageEntry_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_SimpleNonModalMessageQueueDisplay_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WB_Slider_Theme2_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Button_Basic_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_CustomConsole_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_DebugLog_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Entry_DebugLog_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Entry_MapLoader_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Entry_ModButtons_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Entry_ModList_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Entry_ModListInformation_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Entry_Text_MapLoader_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Keyboard_Basic_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Main_Entry_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_MapLoader_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_ModButtonMenu_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_ModList_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_ModLoader_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\WBP_Reconstructor_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Weather_Effects_Interface_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Weather_Mask_Brush_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\Weather_Override_Volume_functions.cpp"/>
+    <ClCompile Include="$(ProjectDir)..\ThirdParty\SDK_20261102\SDK\XShip_functions.cpp"/>
+    <ClCompile Include="Console.cpp"/>
+    <ClCompile Include="CrashDetector.cpp"/>
+    <ClCompile Include="CrashGuard.cpp"/>
+    <ClCompile Include="DebugFunctionRegistry.cpp"/>
+    <ClCompile Include="dllmain.cpp"/>
+    <ClCompile Include="GameThreadDispatcher.cpp"/>
+    <ClCompile Include="FunctionHook.cpp"/>
+    <ClCompile Include="Hooks.cpp"/>
+    <ClCompile Include="NativeInvoker.cpp"/>
+    <ClCompile Include="NativeRuntime.cpp"/>
+    <ClCompile Include="VestLightGuard.cpp"/>
+    <ClCompile Include="RuntimeResourceCatalog.cpp"/>
+    <ClCompile Include="VoiceMusicService.cpp"/>
+    <ClCompile Include="DriveVehicleSystem.cpp"/>
+    <ClCompile Include="Modules.cpp"/>
+    <ClCompile Include="PipeServer.cpp"/>
+    <ClCompile Include="Protocol.cpp"/>
+    <ClCompile Include="SteamLobbyService.cpp"/>
+    <ClCompile Include="EosLobbyService.cpp"/>
+    <ClCompile Include="EosDeviceIdProfileHook.cpp"/>
+    <ClCompile Include="ShippingViewModeForce.cpp"/>
+    <ClCompile Include="MapChangeTransformHook.cpp"/>
+    <ClCompile Include="WorldResolver.cpp"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ItemGroup>
+    <None Include="$(ProjectDir)..\ThirdParty\EOS\SEMOD_EOSSDK-Win64-Shipping.dll" />
+  </ItemGroup>
+  <Target Name="CopyPrivateEosRuntime" AfterTargets="Build">
+    <Copy SourceFiles="$(ProjectDir)..\ThirdParty\EOS\SEMOD_EOSSDK-Win64-Shipping.dll" DestinationFiles="$(OutDir)SEMOD_EOSSDK-Win64-Shipping.dll" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

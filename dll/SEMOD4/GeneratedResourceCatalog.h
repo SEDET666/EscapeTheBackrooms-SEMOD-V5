@@ -1,0 +1,126 @@
+#pragma once
+
+#include <array>
+#include <string_view>
+
+namespace semod::resource_catalog {
+
+struct NamedClass final { std::string_view label; std::string_view path; std::string_view className; };
+
+inline constexpr std::array<NamedClass, 37> kEntityClasses{{
+    {"细菌", "/Game/Entity/AI/Bacteria_BP.Bacteria_BP_C", "Bacteria_BP_C"},
+    {"细菌（不打人）", "/Game/Entity/Howler_BP.Howler_BP_C", "Howler_BP_C"},
+    {"窃皮者", "/Game/Entity/SkinStealer/BP_SkinStealer.BP_SkinStealer_C", "BP_SkinStealer_C"},
+    {"拿手电的窃皮", "/Game/Entity/SkinStealer/Cave/BP_SkinStealer_Cave.BP_SkinStealer_Cave_C", "BP_SkinStealer_Cave_C"},
+    {"Level 0.1窃皮", "/Game/Entity/SkinStealer/BP_SkinStealer_Level07.BP_SkinStealer_Level07_C", "BP_SkinStealer_Level07_C"},
+    {"狗哥", "/Game/Entity/Hound/BP_Hound.BP_Hound_C", "BP_Hound_C"},
+    {"Level Fun派对客", "/Game/Entity/PartyGoerDark/BP_DarkPartyGoer.BP_DarkPartyGoer_C", "BP_DarkPartyGoer_C"},
+    {"Level Run派对客", "/Game/Entity/BP_CheatParty.BP_CheatParty_C", "BP_CheatParty_C"},
+    {"the end", "/Game/Entity/Scratcher_BP.Scratcher_BP_C", "Scratcher_BP_C"},
+    {"管道笑魇", "/Game/Entity/Smiler_BP.Smiler_BP_C", "Smiler_BP_C"},
+    {"熄灯悲尸", "/Game/Entity/Wretch/BP_Wretch.BP_Wretch_C", "BP_Wretch_C"},
+    {"七层之物 (有bug）", "/Game/Entity/Fish/BP_Fish.BP_Fish_C", "BP_Fish_C"},
+    {"七层之物会转圈", "/Game/Entity/Fish/BP_Fish_Scare.BP_Fish_Scare_C", "BP_Fish_Scare_C"},
+    {"木偶人", "/Game/Entity/AnimatedDoll/BP_Animation.BP_Animation_C", "BP_Animation_C"},
+    {"小飞蛾", "/Game/Entity/DeathMoth/MaleMoths/BP_Moths.BP_Moths_C", "BP_Moths_C"},
+    {"大飞蛾", "/Game/Entity/DeathMoth/FemaleMoth/BP_Moth.BP_Moth_C", "BP_Moth_C"},
+    {"洞穴飞蛾", "/Game/Entity/DeathMoth/FemaleMoth/BP_Cave_Moth.BP_Cave_Moth_C", "BP_Cave_Moth_C"},
+    {"道路无面人", "/Game/Entity/Faceling/Road/BP_Faceling_Road.BP_Faceling_Road_C", "BP_Faceling_Road_C"},
+    {"拿电锯的五面人", "/Game/Entity/Faceling/BP_Faceling.BP_Faceling_C", "BP_Faceling_C"},
+    {"骨盗", "/Game/Entity/BoneThief/BP_BoneThief.BP_BoneThief_C", "BP_BoneThief_C"},
+    {"肢团", "/Game/Entity/Clumps/BP_Clump.BP_Clump_C", "BP_Clump_C"},
+    {"水池的肢团", "/Game/Entity/Clumps/Poolrooms/BP_Clump_Poolrooms.BP_Clump_Poolrooms_C", "BP_Clump_Poolrooms_C"},
+    {"Level Fun+门后派对客(会消失)", "/Game/Entity/HidingPartyGoer/BP_HidingPartygoer.BP_HidingPartygoer_C", "BP_HidingPartygoer_C"},
+    {"派对之主", "/Game/Entity/PartyHost/BP_PartyHost.BP_PartyHost_C", "BP_PartyHost_C"},
+    {"Level ！-！笑脸（跑巨快）", "/Game/Entity/RoamingSmiler/BP_Roaming_Smiler.BP_Roaming_Smiler_C", "BP_Roaming_Smiler_C"},
+    {"新版派对客（会走动）", "/Game/Entity/RoamingPartyGoer/BP_RoamingPartygoer.BP_RoamingPartygoer_C", "BP_RoamingPartygoer_C"},
+    {"新版慢派对客", "/Game/Entity/RoamingPartyGoer/BP_RoamingPartygoer_Slow.BP_RoamingPartygoer_Slow_C", "BP_RoamingPartygoer_Slow_C"},
+    {"快速派对客", "/Game/Entity/RoamingPartyGoer/BP_RoamingPartygoer_Idle.BP_RoamingPartygoer_Idle_C", "BP_RoamingPartygoer_Idle_C"},
+    {"扫兴客", "/Game/Entity/PartyPooper/BP_Partypooper.BP_Partypooper_C", "BP_Partypooper_C"},
+    {"水解细菌", "/Game/Entity/HydroPlague/BP_HydroPlague.BP_HydroPlague_C", "BP_HydroPlague_C"},
+    {"崩溃", "/Game/Entity/AranaeMembri/BP_Membri.BP_Membri_C", "BP_Membri_C"},
+    {"房间悲尸", "/Game/Entity/Wretch/BP_Wretch_House.BP_Wretch_House_C", "BP_Wretch_House_C"},
+    {"地下悲尸", "/Game/Entity/Wretch/BP_Wretch_Basement.BP_Wretch_Basement_C", "BP_Wretch_Basement_C"},
+    {"电水", "/Game/ElectricalStation/Electricity/BP_ElectricPuddle.BP_ElectricPuddle_C", "BP_ElectricPuddle_C"},
+    {"Kitty", "/Game/Entity/Entity974/BP_Entity974.BP_Entity974_C", "BP_Entity974_C"},
+    {"鲨鱼", "/Game/LevelPlasticMariana/Blueprints/Entity/BP_PMShark.BP_PMShark_C", "BP_PMShark_C"},
+    {"抓挠者_PM", "/Game/Entity/Scratcher_BP_PM.Scratcher_BP_PM_C", "Scratcher_BP_PM_C"},
+}};
+
+
+inline constexpr std::array<std::string_view, 28> kDroppedItemClasses{{
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_AlmondWater.BP_DroppedItem_AlmondWater_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_AlmondBottle.BP_DroppedItem_AlmondBottle_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_BugSpray.BP_DroppedItem_BugSpray_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Crowbar.BP_DroppedItem_Crowbar_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_EnergyBar.BP_DroppedItem_EnergyBar_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Flashlight.BP_DroppedItem_Flashlight_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Jelly.BP_DroppedItem_Jelly_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Juice.BP_DroppedItem_Juice_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_LiDAR.BP_DroppedItem_LiDAR_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_LiquidPain.BP_DroppedItem_LiquidPain_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Thermometer.BP_DroppedItem_Thermometer_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Chainsaw.BP_DroppedItem_Chainsaw_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_DivingHelmet.BP_DroppedItem_DivingHelmet_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_FlareGun.BP_DroppedItem_FlareGun_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_WalkieTalkie.BP_DroppedItem_WalkieTalkie_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Firework.BP_DroppedItem_Firework_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Ticket.BP_DroppedItem_Ticket_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Glowstick_Red.BP_DroppedItem_Glowstick_Red_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Glowstick_Yellow.BP_DroppedItem_Glowstick_Yellow_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Glowstick.BP_DroppedItem_Glowstick_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Glowstick_Blue.BP_DroppedItem_Glowstick_Blue_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Camera.BP_DroppedItem_Camera_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Rope.BP_DroppedItem_Rope_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Knife.BP_DroppedItem_Knife_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Toy.BP_DroppedItem_Toy_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_MyCustomItem.BP_DroppedItem_MyCustomItem_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_BallPit.BP_DroppedItem_BallPit_C",
+    "/Game/NewInventorySystem/DroppedItems/BP_DroppedItem_Ball.BP_DroppedItem_Ball_C",
+}};
+
+
+inline constexpr std::array<std::string_view, 27> kHandItemClasses{{
+    "/Game/NewInventorySystem/Items/BP_Item_AlmondWater.BP_Item_AlmondWater_C",
+    "/Game/NewInventorySystem/Items/BP_Item_AlmondBottle.BP_Item_AlmondBottle_C",
+    "/Game/NewInventorySystem/Items/BP_Item_BugSpray.BP_Item_BugSpray_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Crowbar.BP_Item_Crowbar_C",
+    "/Game/NewInventorySystem/Items/BP_EnergyBar.BP_EnergyBar_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Flashlight.BP_Item_Flashlight_C",
+    "/Game/NewInventorySystem/Items/BP_MothJelly.BP_MothJelly_C",
+    "/Game/NewInventorySystem/Items/BP_Juice.BP_Juice_C",
+    "/Game/NewInventorySystem/Items/BP_Scanner.BP_Scanner_C",
+    "/Game/NewInventorySystem/Items/BP_Liquid_Pain.BP_Liquid_Pain_C",
+    "/Game/NewInventorySystem/Items/BP_Thermometer.BP_Thermometer_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Chainsaw.BP_Item_Chainsaw_C",
+    "/Game/NewInventorySystem/Items/BP_Diving_Helmet.BP_Diving_Helmet_C",
+    "/Game/NewInventorySystem/Items/BP_FlareGun.BP_FlareGun_C",
+    "/Game/NewInventorySystem/Items/BP_WalkieTalkie.BP_WalkieTalkie_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Firework.BP_Item_Firework_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Ticket.BP_Item_Ticket_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Glowstick_Red.BP_Item_Glowstick_Red_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Glowstick_Yellow.BP_Item_Glowstick_Yellow_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Glowstick.BP_Item_Glowstick_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Glowstick_Blue.BP_Item_Glowstick_Blue_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Camera.BP_Item_Camera_C",
+    "/Game/NewInventorySystem/Items/BP_Rope.BP_Rope_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Knife.BP_Item_Knife_C",
+    "/Game/NewInventorySystem/Items/BP_Item_Toy.BP_Item_Toy_C",
+    "/Game/Items/BP_MyCustomItem.BP_MyCustomItem_C",
+    "/Game/NewInventorySystem/Items/BP_Item_PlasticBall.BP_Item_PlasticBall_C",
+}};
+
+inline constexpr std::array<std::string_view, 10> kSpecialEquipClasses{{
+    "/Game/ComputerSystem/Blueprints/BP_Init.BP_Init_C",
+    "/Game/MainMenu/BP_MenuActor.BP_MenuActor_C",
+    "/Game/Level94/BP_Siren.BP_Siren_C",
+    "/Game/ElectricalStation/Electricity/BP_ElectricPuddle.BP_ElectricPuddle_C",
+    "/Game/Game/BP_Dismembered.BP_Dismembered_C",
+    "/Script/Engine.PlayerController",
+    "/Game/gr22gr/bwr3br3.bwr3br3_C",
+    "/Game/Maps/MainMenuMap.MainMenuMap_C",
+    "/Game/Game/BP_Ragdoll.BP_Ragdoll_C",
+    "/Game/HorrorAI/Blueprints/Core/HT_PlayerCharater.HT_PlayerCharater_C",
+}};
+
+} // namespace semod::resource_catalog
