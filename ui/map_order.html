@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>地图列表来源与顺序</title>
+  <link rel="stylesheet" href="map_order.css" /><link rel="stylesheet" href="map-catalog.css" />
+<script src="i18n.js"></script></head>
+<body>
+  <div class="window-shell">
+    <header class="titlebar" data-tauri-drag-region>
+      <div class="brand">S</div>
+      <div class="title" data-tauri-drag-region><strong>地图列表来源与顺序</strong><span>静态／动态</span></div>
+      <div class="spacer" data-tauri-drag-region></div>
+      <button id="minimize" class="window-button" title="最小化">−</button>
+      <button id="close" class="window-button close" title="关闭">×</button>
+    </header>
+    <main class="content">
+      <div id="editor"></div>
+      <p id="status"></p>
+    </main>
+  </div>
+  <script src="map-catalog.js"></script><script src="map_order.js"></script>
+</body>
+</html>

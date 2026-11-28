@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEMOD免费版 5.23</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="map-catalog.css">
+<script src="i18n.js"></script></head>
+<body>
+  <div class="window-shell">
+    <header class="titlebar" data-tauri-drag-region>
+      <button id="backButton" class="window-button back-button" title="返回" aria-label="返回">&#x2190;</button>
+      <div class="window-title" data-tauri-drag-region>SEMOD免费版 5.23</div>
+      <div class="window-spacer" data-tauri-drag-region></div>
+      <button id="minimizeButton" class="window-button" title="最小化" aria-label="最小化">&#x2212;</button>
+      <button id="maximizeButton" class="window-button" title="最大化" aria-label="最大化">&#x25A1;</button>
+      <button id="closeButton" class="window-button close" title="关闭" aria-label="关闭">&#x00D7;</button>
+    </header>
+
+    <div class="app-body">
+      <aside id="sidebar" class="sidebar" aria-label="主导航">
+        <button id="navToggle" class="rail-button menu-button" title="展开导航" aria-label="展开导航"><span class="menu-lines"></span><span class="rail-label">收起导航</span></button>
+        <nav id="pageNav" class="primary-nav"></nav>
+        <div class="rail-spacer"></div>
+        <nav id="bottomNav" class="bottom-nav"></nav>
+      </aside>
+
+      <main id="contentShell" class="content-shell">
+        <div id="connectionBar" class="connection-bar" hidden>
+          <span id="connectionSpinner" class="connection-spinner" hidden></span>
+          <span id="connectionStatus" class="connection-status">DLL 未连接</span>
+          <button id="injectButton" class="fluent-button connection-button" title="将 SEMOD4.dll 注入游戏"><span class="button-icon">&#x29C9;</span>手动注入</button>
+          <button id="retryButton" class="fluent-button connection-button" title="重新连接 DLL"><span class="button-icon refresh-icon">&#x21BB;</span>重试连接</button>
+        </div>
+
+        <section id="pageHeader" class="page-header">
+          <h1 id="pageTitle">SEMOD免费版</h1>
+          <p id="pageSubtitle"></p>
+        </section>
+
+        <section id="playerBar" class="player-bar" hidden>
+          <label for="playerSearch">当前玩家：</label>
+          <input id="playerSearch" class="fluent-input player-search" type="search" placeholder="搜索玩家名、Steam 名称或 SteamID" autocomplete="off" />
+          <select id="playerSelect" class="fluent-select player-select"><option value="0">连接 DLL 后加载玩家</option></select>
+          <button id="refreshPlayersButton" class="fluent-button"><span class="button-icon refresh-icon">&#x21BB;</span>刷新玩家</button>
+        </section>
+
+        <div id="noticeStack" class="notice-stack" aria-live="polite"></div>
+        <section id="pageRoot" class="page-root"></section>
+      </main>
+    </div>
+  </div>
+
+  <div id="modalRoot" class="modal-root" hidden></div>
+  <script src="secmd-language.js"></script>
+  <script src="secmd-worker-runtime.js"></script><script src="map-catalog.js"></script><script src="amse-codec.js"></script>
+  <script src="secmd-service.js"></script>
+  <script src="secmd-hook-compiler.js"></script>
+  <script src="secmd-plugin.js"></script><script src="secmd-development-plugin.js"></script>
+  <script src="openclaw-agent.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

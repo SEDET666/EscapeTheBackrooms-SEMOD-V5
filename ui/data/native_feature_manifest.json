@@ -1,0 +1,1700 @@
+{
+  "version": 4,
+  "architecture": "Rust + Tauri UI -> SEMOD4 native runtime (no Blueprint command dispatch)",
+  "blueprint_dependency": false,
+  "count": 187,
+  "pages": {
+    "players": 81,
+    "maps": 19,
+    "actors": 52,
+    "other": 21,
+    "mod_settings": 14
+  },
+  "features": [
+    {
+      "page": "players",
+      "section": "WBP_PlayerOPT",
+      "section_title": "玩家操作",
+      "control": "Button_118",
+      "title": "全体禁止移动",
+      "command": "native.feature.WBP_PlayerOPT.Button_118",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerOPT",
+      "section_title": "玩家操作",
+      "control": "Button_28",
+      "title": "禁止玩家移动",
+      "command": "native.feature.WBP_PlayerOPT.Button_28",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerOPT",
+      "section_title": "玩家操作",
+      "control": "Button_10",
+      "title": "暂停该玩家",
+      "command": "native.feature.WBP_PlayerOPT.Button_10",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerOPT",
+      "section_title": "玩家操作",
+      "control": "Button_42",
+      "title": "隐身",
+      "command": "native.feature.WBP_PlayerOPT.Button_42",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerOPT",
+      "section_title": "玩家操作",
+      "control": "Button_7",
+      "title": "杀死该玩家",
+      "command": "native.feature.WBP_PlayerOPT.Button_7",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerOPT",
+      "section_title": "玩家操作",
+      "control": "Button_19",
+      "title": "删全部人",
+      "command": "native.feature.WBP_PlayerOPT.Button_19",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerOPT",
+      "section_title": "玩家操作",
+      "control": "Button_13",
+      "title": "清理假人",
+      "command": "native.feature.WBP_PlayerOPT.Button_13",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_36",
+      "title": "自动复活(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_36",
+      "toggle": true,
+      "source_command": "legacy.WBP_PlayerOPT.Button_36"
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_20",
+      "title": "获取",
+      "command": "native.feature.WBP_PlayerAtt.Button_20",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_18",
+      "title": "设置",
+      "command": "native.feature.WBP_PlayerAtt.Button_18",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_122",
+      "title": "全员设置",
+      "command": "native.feature.WBP_PlayerAtt.Button_122",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_123",
+      "title": "全员撤销",
+      "command": "native.feature.WBP_PlayerAtt.Button_123",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_78",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_78",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_2",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_2",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_3",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_3",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_4",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_4",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_5",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_5",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_6",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_6",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_11",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_11",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_12",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_12",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_14",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_14",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_15",
+      "title": "全员应用",
+      "command": "native.feature.WBP_PlayerAtt.Button_15",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_46",
+      "title": "客户端可以加速穿墙(关)",
+      "command": "native.feature.WBP_PlayerAtt.Button_46",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAtt",
+      "section_title": "玩家属性",
+      "control": "Button_BlockServerMovement",
+      "title": "拦截服务器移动包(关)",
+      "command": "native.feature.WBP_PlayerAtt.Button_BlockServerMovement",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerLocalition",
+      "section_title": "玩家位置",
+      "control": "Button_1",
+      "title": "保存当前位置",
+      "command": "native.feature.WBP_PlayerLocalition.Button_1",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerLocalition",
+      "section_title": "玩家位置",
+      "control": "Button_103",
+      "title": "传送",
+      "command": "native.feature.WBP_PlayerLocalition.Button_103",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerLocalition",
+      "section_title": "玩家位置",
+      "control": "Button_50",
+      "title": "传送到",
+      "command": "native.feature.WBP_PlayerLocalition.Button_50",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerLocalition",
+      "section_title": "玩家位置",
+      "control": "Button_51",
+      "title": "全体传送",
+      "command": "native.feature.WBP_PlayerLocalition.Button_51",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_157",
+      "title": "提示",
+      "command": "native.feature.WBP_PlayerModels.Button_157",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button",
+      "title": "全员提示",
+      "command": "native.feature.WBP_PlayerModels.Button",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_2",
+      "title": "循环(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_2",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_3",
+      "title": "设定",
+      "command": "native.feature.WBP_PlayerModels.Button_3",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_38",
+      "title": "全员设定",
+      "command": "native.feature.WBP_PlayerModels.Button_38",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_39",
+      "title": "自动设定(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_39",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_24",
+      "title": "播放",
+      "command": "native.feature.WBP_PlayerModels.Button_24",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_29",
+      "title": "全体播放",
+      "command": "native.feature.WBP_PlayerModels.Button_29",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_17",
+      "title": "修改皮肤",
+      "command": "native.feature.WBP_PlayerModels.Button_17",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_1",
+      "title": "玩家旅行",
+      "command": "native.feature.WBP_PlayerModels.Button_1",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_5",
+      "title": "防虚空(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_5",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_6",
+      "title": "自动检测",
+      "command": "native.feature.WBP_PlayerModels.Button_6",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_8",
+      "title": "灵魂出窍",
+      "command": "native.feature.WBP_PlayerModels.Button_8",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_31",
+      "title": "无限体力",
+      "command": "native.feature.WBP_PlayerModels.Button_31",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_25",
+      "title": "踢出游戏",
+      "command": "native.feature.WBP_PlayerModels.Button_25",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_27",
+      "title": "解全员卡加载",
+      "command": "native.feature.WBP_PlayerModels.Button_27",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_9",
+      "title": "无碰撞(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_9",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_37",
+      "title": "名字显示(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_37",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_53",
+      "title": "烟花防炸人(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_53",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_116",
+      "title": "无敌(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_116",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_30",
+      "title": "穿墙",
+      "command": "native.feature.WBP_PlayerModels.Button_30",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_23",
+      "title": "修房主无法捡东西",
+      "command": "native.feature.WBP_PlayerModels.Button_23",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_111",
+      "title": "背包显示(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_111",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_26",
+      "title": "玩家透视(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_26",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_119",
+      "title": "全体无限体力(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_119",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_40",
+      "title": "自动解除卡加载(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_40",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerModels",
+      "section_title": "玩家功能",
+      "control": "Button_4",
+      "title": "无限交互距离(关)",
+      "command": "native.feature.WBP_PlayerModels.Button_4",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerStart",
+      "section_title": "玩家出生点",
+      "control": "Button_Locate",
+      "title": "定位",
+      "command": "native.feature.WBP_PlayerStart.Button_Locate",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerStart",
+      "section_title": "玩家出生点",
+      "control": "Button_61",
+      "title": "获取玩家出生点",
+      "command": "native.feature.WBP_PlayerStart.Button_61",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerStart",
+      "section_title": "玩家出生点",
+      "control": "Button_58",
+      "title": "设置玩家出生点",
+      "command": "native.feature.WBP_PlayerStart.Button_58",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerStart",
+      "section_title": "玩家出生点",
+      "control": "Button_62",
+      "title": "设置全体出生点",
+      "command": "native.feature.WBP_PlayerStart.Button_62",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerStart",
+      "section_title": "玩家出生点",
+      "control": "Button_63",
+      "title": "出生点显示(关)",
+      "command": "native.feature.WBP_PlayerStart.Button_63",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerTracks",
+      "section_title": "玩家轨迹",
+      "control": "Button_80",
+      "title": "开始记录玩家轨迹",
+      "command": "native.feature.WBP_PlayerTracks.Button_80",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerTracks",
+      "section_title": "玩家轨迹",
+      "control": "Button_81",
+      "title": "执行记录的轨迹数据",
+      "command": "native.feature.WBP_PlayerTracks.Button_81",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerTracks",
+      "section_title": "玩家轨迹",
+      "control": "Button_83",
+      "title": "观看记录的轨迹数据",
+      "command": "native.feature.WBP_PlayerTracks.Button_83",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerTracks",
+      "section_title": "玩家轨迹",
+      "control": "Button_82",
+      "title": "清空记录的轨迹数据",
+      "command": "native.feature.WBP_PlayerTracks.Button_82",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerTracks",
+      "section_title": "玩家轨迹",
+      "control": "Button_108",
+      "title": "加载",
+      "command": "native.feature.WBP_PlayerTracks.Button_108",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerTracks",
+      "section_title": "玩家轨迹",
+      "control": "Button_109",
+      "title": "保存",
+      "command": "native.feature.WBP_PlayerTracks.Button_109",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerPlay",
+      "section_title": "娱乐",
+      "control": "Button_30",
+      "title": "自己第三人称(关)",
+      "command": "native.feature.WBP_PlayerPlay.Button_30",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerPlay",
+      "section_title": "娱乐",
+      "control": "Button",
+      "title": "全体旋转(关)",
+      "command": "native.feature.WBP_PlayerPlay.Button",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerPlay",
+      "section_title": "娱乐",
+      "control": "Button_1",
+      "title": "窃皮可以开门(关)",
+      "command": "native.feature.WBP_PlayerPlay.Button_1",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerPlay",
+      "section_title": "娱乐",
+      "control": "Button_3",
+      "title": "飞行(关)",
+      "command": "native.feature.WBP_PlayerPlay.Button_3",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerPlay",
+      "section_title": "娱乐",
+      "control": "Button_2",
+      "title": "进房欢迎语(关)",
+      "command": "native.feature.WBP_PlayerPlay.Button_2",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerPlay",
+      "section_title": "娱乐",
+      "control": "Button_4",
+      "title": "弹跳",
+      "command": "native.feature.WBP_PlayerPlay.Button_4",
+      "toggle": false
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerPlay",
+      "section_title": "娱乐",
+      "control": "Button_5",
+      "title": "移动复制(开)",
+      "command": "native.feature.WBP_PlayerPlay.Button_5",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerPlay",
+      "section_title": "娱乐",
+      "control": "CheckBox_2",
+      "title": "自动跳跃",
+      "command": "native.feature.WBP_PlayerPlay.CheckBox_2",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerPlay",
+      "section_title": "娱乐",
+      "control": "Button_6",
+      "title": "连跳(关)",
+      "command": "native.feature.WBP_PlayerPlay.Button_6",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAntiCheat",
+      "section_title": "防止玩家作弊",
+      "control": "Button_BlockVestLight",
+      "title": "禁止背心灯使用(关)",
+      "command": "native.feature.WBP_PlayerAntiCheat.Button_BlockVestLight",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAntiCheat",
+      "section_title": "防止玩家作弊",
+      "control": "Button_144",
+      "title": "防止玩刀(关)",
+      "command": "native.feature.WBP_PlayerAntiCheat.Button_144",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAntiCheat",
+      "section_title": "防止玩家作弊",
+      "control": "Button_45",
+      "title": "反手持非法物品(关)",
+      "command": "native.feature.WBP_PlayerAntiCheat.Button_45",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAntiCheat",
+      "section_title": "防止玩家作弊",
+      "control": "Button_33",
+      "title": "防止改名(关)",
+      "command": "native.feature.WBP_PlayerAntiCheat.Button_33",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAntiCheat",
+      "section_title": "防止玩家作弊",
+      "control": "Button_PreventLobbyFreeze",
+      "title": "防止卡房(关)",
+      "command": "native.feature.WBP_PlayerAntiCheat.Button_PreventLobbyFreeze",
+      "toggle": true
+    },
+    {
+      "page": "players",
+      "section": "WBP_PlayerAntiCheat",
+      "section_title": "防止玩家作弊",
+      "control": "Button_16",
+      "title": "防止游戏崩溃(关)",
+      "command": "native.feature.WBP_PlayerAntiCheat.Button_16",
+      "toggle": true
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPSELECTION",
+      "section_title": "关卡切换",
+      "control": "Button_VIP_1",
+      "title": "调整地图顺序",
+      "command": "native.feature.WBP_MAPSELECTION.Button_VIP_1",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPSELECTION",
+      "section_title": "关卡切换",
+      "control": "Button_5",
+      "title": "流送",
+      "command": "native.feature.WBP_MAPSELECTION.Button_5",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPSELECTION",
+      "section_title": "关卡切换",
+      "control": "Button_4",
+      "title": "加载",
+      "command": "native.feature.WBP_MAPSELECTION.Button_4",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPSELECTION",
+      "section_title": "关卡切换",
+      "control": "Button_6",
+      "title": "缓存",
+      "command": "native.feature.WBP_MAPSELECTION.Button_6",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPDATA",
+      "section_title": "地图属性",
+      "control": "Button_70",
+      "title": "设置",
+      "command": "native.feature.WBP_MAPDATA.Button_70",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button",
+      "title": "切换到上一个视图模式",
+      "command": "native.feature.WBP_MAPFUNC.Button",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_3",
+      "title": "切换到下一个视图模式",
+      "command": "native.feature.WBP_MAPFUNC.Button_3",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_ViewMode",
+      "title": "切换视图模式",
+      "command": "native.feature.WBP_MAPFUNC.Button_ViewMode",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_117",
+      "title": "无摔落伤害(关)",
+      "command": "native.feature.WBP_MAPFUNC.Button_117",
+      "toggle": true
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_65",
+      "title": "笼子下水",
+      "command": "native.feature.WBP_MAPFUNC.Button_65",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_1",
+      "title": "过山车开始计时",
+      "command": "native.feature.WBP_MAPFUNC.Button_1",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_2",
+      "title": "杀人小丑激活",
+      "command": "native.feature.WBP_MAPFUNC.Button_2",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_98",
+      "title": "深海快船初始化",
+      "command": "native.feature.WBP_MAPFUNC.Button_98",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_99",
+      "title": "酒店开门",
+      "command": "native.feature.WBP_MAPFUNC.Button_99",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_100",
+      "title": "酒店开锁",
+      "command": "native.feature.WBP_MAPFUNC.Button_100",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_72",
+      "title": "Level94切换白天黑夜",
+      "command": "native.feature.WBP_MAPFUNC.Button_72",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_9",
+      "title": "跳过Bunker动画(关)",
+      "command": "native.feature.WBP_MAPFUNC.Button_9",
+      "toggle": true
+    },
+    {
+      "page": "maps",
+      "section": "WBP_MAPFUNC",
+      "section_title": "地图功能",
+      "control": "Button_7",
+      "title": "解锁3999游戏机",
+      "command": "native.feature.WBP_MAPFUNC.Button_7",
+      "toggle": false
+    },
+    {
+      "page": "maps",
+      "section": "WBP_AI",
+      "section_title": "AI",
+      "control": "Button_64",
+      "title": "增加AI移动路径(实体任何图都能动)",
+      "command": "native.feature.WBP_AI.Button_64",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnActor",
+      "section_title": "Actor生成",
+      "control": "Button_15",
+      "title": "定位",
+      "command": "native.feature.WBP_SpawnActor.Button_15",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnActor",
+      "section_title": "Actor生成",
+      "control": "Button_3",
+      "title": "生成",
+      "command": "native.feature.WBP_SpawnActor.Button_3",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnActor",
+      "section_title": "Actor生成",
+      "control": "Button_16",
+      "title": "删除",
+      "command": "native.feature.WBP_SpawnActor.Button_16",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnActor",
+      "section_title": "Actor生成",
+      "control": "Button_106",
+      "title": "收录",
+      "command": "native.feature.WBP_SpawnActor.Button_106",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnActor",
+      "section_title": "Actor生成",
+      "control": "Button_6",
+      "title": "设置",
+      "command": "native.feature.WBP_SpawnActor.Button_6",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnActor",
+      "section_title": "Actor生成",
+      "control": "Button_17",
+      "title": "生成",
+      "command": "native.feature.WBP_SpawnActor.Button_17",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_102",
+      "title": "定位",
+      "command": "native.feature.WBP_SpawnObject.Button_102",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_104",
+      "title": "生成",
+      "command": "native.feature.WBP_SpawnObject.Button_104",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button",
+      "title": "生成",
+      "command": "native.feature.WBP_SpawnObject.Button",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_1",
+      "title": "批量生成选中",
+      "command": "native.feature.WBP_SpawnObject.Button_1",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_4",
+      "title": "生成静态网格体",
+      "command": "native.feature.WBP_SpawnObject.Button_4",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_132",
+      "title": "收录准心actor类到列表",
+      "command": "native.feature.WBP_SpawnObject.Button_132",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_133",
+      "title": "生成",
+      "command": "native.feature.WBP_SpawnObject.Button_133",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_134",
+      "title": "移出",
+      "command": "native.feature.WBP_SpawnObject.Button_134",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_105",
+      "title": "删除",
+      "command": "native.feature.WBP_SpawnObject.Button_105",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_107",
+      "title": "收录",
+      "command": "native.feature.WBP_SpawnObject.Button_107",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_2",
+      "title": "全部删除",
+      "command": "native.feature.WBP_SpawnObject.Button_2",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_SpawnObject",
+      "section_title": "物件生成",
+      "control": "Button_3",
+      "title": "全部收录",
+      "command": "native.feature.WBP_SpawnObject.Button_3",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_23",
+      "title": "添加",
+      "command": "native.feature.WBP_ItemOpt.Button_23",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_91",
+      "title": "全员添加",
+      "command": "native.feature.WBP_ItemOpt.Button_91",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_24",
+      "title": "丢出",
+      "command": "native.feature.WBP_ItemOpt.Button_24",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_18",
+      "title": "生成",
+      "command": "native.feature.WBP_ItemOpt.Button_18",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_92",
+      "title": "全员生成",
+      "command": "native.feature.WBP_ItemOpt.Button_92",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_71",
+      "title": "使用",
+      "command": "native.feature.WBP_ItemOpt.Button_71",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_93",
+      "title": "全员使用",
+      "command": "native.feature.WBP_ItemOpt.Button_93",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_39",
+      "title": "清理全图物品",
+      "command": "native.feature.WBP_ItemOpt.Button_39",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_41",
+      "title": "清理全图实体",
+      "command": "native.feature.WBP_ItemOpt.Button_41",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_4",
+      "title": "实体透视(关)",
+      "command": "native.feature.WBP_ItemOpt.Button_4",
+      "toggle": true
+    },
+    {
+      "page": "actors",
+      "section": "WBP_ItemOpt",
+      "section_title": "Actor操作",
+      "control": "Button_Test5555",
+      "title": "测试5555",
+      "command": "native.feature.WBP_ItemOpt.Button_Test5555",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_UDWeather",
+      "section_title": "UDW天气相关",
+      "control": "Button_146",
+      "title": "生成UDW",
+      "command": "native.feature.WBP_UDWeather.Button_146",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_UDWeather",
+      "section_title": "UDW天气相关",
+      "control": "Button_148",
+      "title": "闪电生成",
+      "command": "native.feature.WBP_UDWeather.Button_148",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_UDWeather",
+      "section_title": "UDW天气相关",
+      "control": "Button_147",
+      "title": "设置天气",
+      "command": "native.feature.WBP_UDWeather.Button_147",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_7",
+      "title": "去重",
+      "command": "native.feature.WBP_AMSE.Button_7",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_88",
+      "title": "移除",
+      "command": "native.feature.WBP_AMSE.Button_88",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_85",
+      "title": "销毁",
+      "command": "native.feature.WBP_AMSE.Button_85",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_10",
+      "title": "销毁A",
+      "command": "native.feature.WBP_AMSE.Button_10",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_90",
+      "title": "全销毁",
+      "command": "native.feature.WBP_AMSE.Button_90",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_89",
+      "title": "全移除",
+      "command": "native.feature.WBP_AMSE.Button_89",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_87",
+      "title": "收录",
+      "command": "native.feature.WBP_AMSE.Button_87",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_86",
+      "title": "保存",
+      "command": "native.feature.WBP_AMSE.Button_86",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button",
+      "title": "定位选点A",
+      "command": "native.feature.WBP_AMSE.Button",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_1",
+      "title": "定位选点B",
+      "command": "native.feature.WBP_AMSE.Button_1",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_2",
+      "title": "全部销毁",
+      "command": "native.feature.WBP_AMSE.Button_2",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_3",
+      "title": "全部销毁a",
+      "command": "native.feature.WBP_AMSE.Button_3",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_4",
+      "title": "全部收录",
+      "command": "native.feature.WBP_AMSE.Button_4",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_6",
+      "title": "移动",
+      "command": "native.feature.WBP_AMSE.Button_6",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_5",
+      "title": "移动A",
+      "command": "native.feature.WBP_AMSE.Button_5",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_84",
+      "title": "加载",
+      "command": "native.feature.WBP_AMSE.Button_84",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_9",
+      "title": "升级为",
+      "command": "native.feature.WBP_AMSE.Button_9",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_114",
+      "title": "加入自动加载列表",
+      "command": "native.feature.WBP_AMSE.Button_114",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "Button_115",
+      "title": "移出自动加载列表",
+      "command": "native.feature.WBP_AMSE.Button_115",
+      "toggle": false
+    },
+    {
+      "page": "actors",
+      "section": "WBP_AMSE",
+      "section_title": "ActorMapSEDET自定义地图",
+      "control": "CheckBox_111",
+      "title": "自动加载",
+      "command": "native.feature.WBP_AMSE.CheckBox_111",
+      "toggle": true
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_157",
+      "title": "提示",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_157",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_12",
+      "title": "定时消息(关)",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_12",
+      "toggle": true
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_14",
+      "title": "+",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_14",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_15",
+      "title": "-",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_15",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_94",
+      "title": "发送",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_94",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_95",
+      "title": "移除所有消息",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_95",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_96",
+      "title": "聊天框(可见)",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_96",
+      "toggle": true
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button",
+      "title": "Actor卡片(不显示)",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button",
+      "toggle": true
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_10",
+      "title": "信号枪打飞玩家(关)",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_10",
+      "toggle": true
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "CheckBox_415",
+      "title": "可打飞实体",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.CheckBox_415",
+      "toggle": true
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_9",
+      "title": "BOOM",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_9",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_1",
+      "title": "名字打字机(关)",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_1",
+      "toggle": true
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_2",
+      "title": "皮肤RGB(关)",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_2",
+      "toggle": true
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_11",
+      "title": "无限开枪(关)",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_11",
+      "toggle": true
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_4",
+      "title": "刷新",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_4",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_5",
+      "title": "加入会话",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_5",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_6",
+      "title": "获取",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_6",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_19",
+      "title": "复制",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_19",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_7",
+      "title": "加入",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_7",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_22",
+      "title": "加入",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_22",
+      "toggle": false
+    },
+    {
+      "page": "other",
+      "section": "WBP_SEMOD_OtherMenu",
+      "section_title": "其它功能",
+      "control": "Button_13",
+      "title": "启动SECOMMAND编辑器",
+      "command": "native.feature.WBP_SEMOD_OtherMenu.Button_13",
+      "toggle": false
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "Button_60",
+      "title": "防炸房(关)",
+      "command": "native.feature.WBP_ModOPTSettings.Button_60",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "CheckBox_4",
+      "title": "跳过启动动画",
+      "command": "native.feature.WBP_ModOPTSettings.CheckBox_4",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "CheckBox",
+      "title": "多人房间创建",
+      "command": "native.feature.WBP_ModOPTSettings.CheckBox",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "CheckBox_2",
+      "title": "修复房间名中文显示",
+      "command": "native.feature.WBP_ModOPTSettings.CheckBox_2",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "CheckBox_MaxRoomPlayers",
+      "title": "锁定最大房间人数",
+      "command": "native.feature.WBP_ModOPTSettings.CheckBox_MaxRoomPlayers",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "CheckBox_MaxRoomPlayersAutoBlacklist",
+      "title": "超员拒绝入场并加入黑名单",
+      "command": "native.feature.WBP_ModOPTSettings.CheckBox_MaxRoomPlayersAutoBlacklist",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "Button_76",
+      "title": "移出",
+      "command": "native.feature.WBP_ModOPTSettings.Button_76",
+      "toggle": false
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "Button_75",
+      "title": "拉入",
+      "command": "native.feature.WBP_ModOPTSettings.Button_75",
+      "toggle": false
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "Button",
+      "title": "拉入",
+      "command": "native.feature.WBP_ModOPTSettings.Button",
+      "toggle": false
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "Button_103",
+      "title": "游戏帧数优化(关)",
+      "command": "native.feature.WBP_ModOPTSettings.Button_103",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "WBP_ModOPTSettings",
+      "section_title": "模组功能设置",
+      "control": "Button_1",
+      "title": "最高画质(关)",
+      "command": "native.feature.WBP_ModOPTSettings.Button_1",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "SEMOD_AntiLag",
+      "section_title": "防卡顿",
+      "control": "Button_Shared",
+      "title": "防止自己和房员卡顿",
+      "command": "native.feature.SEMOD_AntiLag.Button_Shared",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "SEMOD_AntiLag",
+      "section_title": "防卡顿",
+      "control": "Button_Self",
+      "title": "防止自己卡顿",
+      "command": "native.feature.SEMOD_AntiLag.Button_Self",
+      "toggle": true
+    },
+    {
+      "page": "mod_settings",
+      "section": "SEMOD_GameControl",
+      "section_title": "游戏控制",
+      "control": "CheckBox_AllowMidJoin",
+      "title": "是否允许中途加入",
+      "command": "native.feature.SEMOD_GameControl.CheckBox_AllowMidJoin",
+      "toggle": true,
+      "source_command": "legacy.SEMODV3_CreditsMenu.CheckBox_415"
+    }
+  ]
+}

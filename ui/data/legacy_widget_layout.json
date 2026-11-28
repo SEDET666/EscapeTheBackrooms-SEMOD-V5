@@ -1,0 +1,3606 @@
+{
+  "version": 3,
+  "pages": {
+    "players": [
+      {
+        "id": "WBP_PlayerOPT",
+        "page": "players",
+        "title": "玩家操作",
+        "source_file": "WBP_PlayerOPT.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_658",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_118",
+                  "text": "全体禁止移动",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_28",
+                  "text": "禁止玩家移动",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_10",
+                  "text": "暂停该玩家",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_42",
+                  "text": "隐身",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_763",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_7",
+                  "text": "杀死该玩家",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_19",
+                  "text": "删全部人",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_13",
+                  "text": "清理假人",
+                  "toggle": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_PlayerAtt",
+        "page": "players",
+        "title": "玩家属性",
+        "source_file": "WBP_PlayerAtt.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_97",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_166",
+                  "text": "玩家名称:"
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_91",
+                  "text": "",
+                  "hint": "请输入要设置的玩家名"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_20",
+                  "text": "获取",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_18",
+                  "text": "设置",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_122",
+                  "text": "全员设置",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_123",
+                  "text": "全员撤销",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_88",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_83",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_174",
+                      "text": "行走速度:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_81",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_78",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_5",
+                      "text": "奔跑速度:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_1",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_2",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_1",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_2",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_8",
+                      "text": "蹲下速度:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_2",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_3",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_3",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_13",
+                      "text": "游泳速度:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_3",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_4",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_5",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_6",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_16",
+                      "text": "跳跃高度:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_4",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_5",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_7",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_18",
+                      "text": "跳跃次数:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_5",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_6",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_8",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_9",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_20",
+                      "text": "最大加速度:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_6",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_11",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_10",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_22",
+                      "text": "滑行设置:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_7",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_12",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_11",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_12",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_25",
+                      "text": "玩家理智:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_8",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_14",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_13",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_27",
+                      "text": "最大体力:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_9",
+                      "value": 0.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_15",
+                      "text": "全员应用",
+                      "toggle": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "Button",
+              "name": "Button_46",
+              "text": "客户端可以加速穿墙(关)",
+              "toggle": true
+            },
+            {
+              "class": "Button",
+              "name": "Button_BlockServerMovement",
+              "text": "拦截服务器移动包(关)",
+              "toggle": true,
+              "state_true_text": "拦截服务器移动包(开)",
+              "state_false_text": "拦截服务器移动包(关)",
+              "tooltip": "拒绝服务器对本地玩家执行移动纠正、回弹和位置传送更新。"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_230",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_258",
+                  "text": "设置经验值:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_89",
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_PlayerLocalition",
+        "page": "players",
+        "title": "玩家位置",
+        "source_file": "WBP_PlayerLocalition.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_81",
+              "children": [
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_85",
+                  "value": 0.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_169",
+                  "value": 0.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_225",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_388",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_1",
+                  "text": "保存当前位置",
+                  "toggle": false
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_228",
+                  "children": [
+                    {
+                      "class": "Button",
+                      "name": "Button_103",
+                      "text": "传送",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_374",
+                  "children": [
+                    {
+                      "class": "ComboBoxString",
+                      "name": "ComboBoxString_3",
+                      "selected": ""
+                    },
+                    {
+                      "class": "HorizontalBox",
+                      "name": "HorizontalBox_207",
+                      "children": [
+                        {
+                          "class": "Button",
+                          "name": "Button_50",
+                          "text": "传送到",
+                          "toggle": false
+                        },
+                        {
+                          "class": "Button",
+                          "name": "Button_51",
+                          "text": "全体传送",
+                          "toggle": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_PlayerModels",
+        "page": "players",
+        "title": "玩家功能",
+        "source_file": "WBP_PlayerModels.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_224",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_195",
+                  "text": "字幕提示:"
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_5",
+                  "text": "",
+                  "hint": "输入提示内容"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_201",
+                  "text": "显示时间:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_21",
+                  "value": 3.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_157",
+                  "text": "提示",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button",
+                  "text": "全员提示",
+                  "toggle": false
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_137",
+                  "text": " "
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_2",
+                  "text": "循环(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_7",
+                  "text": "间隔:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_1",
+                  "value": 3.0
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_112",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_70",
+                  "text": "玩家大小:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox",
+                  "value": 1.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_3",
+                  "text": "设定",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_38",
+                  "text": "全员设定",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_39",
+                  "text": "自动设定(关)",
+                  "toggle": true
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_127",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_57",
+                  "text": "播放音频:"
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_1",
+                  "text": "",
+                  "hint": "Filter options"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_1",
+                  "selected": ""
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_62",
+                  "text": "音量:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_10",
+                  "value": 100.0
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_63",
+                  "text": "倍速:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_11",
+                  "value": 1.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_24",
+                  "text": "播放",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_29",
+                  "text": "全体播放",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_74",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_2",
+                  "text": "修改皮肤:"
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_249",
+                  "children": [
+                    {
+                      "class": "ComboBoxString",
+                      "name": "ComboBoxString",
+                      "selected": ""
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_17",
+                      "text": "修改皮肤",
+                      "toggle": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_73",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_4",
+                  "text": "玩家旅行:"
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox",
+                  "text": "",
+                  "hint": "输入旅行目标"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_1",
+                  "text": "玩家旅行",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_148",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_5",
+                  "text": "防虚空(关)",
+                  "toggle": true,
+                  "runtime_binding": "anti_void_enabled"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_12",
+                  "text": "Z:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_2",
+                  "value": 0.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_6",
+                  "text": "自动检测",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_525",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_535",
+                  "children": [
+                    {
+                      "class": "Button",
+                      "name": "Button_8",
+                      "text": "灵魂出窍",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_31",
+                      "text": "无限体力",
+                      "toggle": false
+                    },
+                    {
+                      "class": "HorizontalBox",
+                      "name": "HorizontalBox_239",
+                      "children": [
+                        {
+                          "class": "Button",
+                          "name": "Button_25",
+                          "text": "踢出游戏",
+                          "toggle": false
+                        }
+                      ]
+                    },
+                    {
+                      "class": "HorizontalBox",
+                      "name": "HorizontalBox_62",
+                      "children": [
+                        {
+                          "class": "Button",
+                          "name": "Button_27",
+                          "text": "解全员卡加载",
+                          "toggle": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_250",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_9",
+                  "text": "无碰撞(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_37",
+                  "text": "名字显示(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_53",
+                  "text": "烟花防炸人(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_116",
+                  "text": "无敌(关)",
+                  "toggle": true
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_4",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_30",
+                  "text": "穿墙",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_23",
+                  "text": "修房主无法捡东西",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_111",
+                  "text": "背包显示(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_116",
+                  "children": [
+                    {
+                      "class": "Button",
+                      "name": "Button_26",
+                      "text": "玩家透视(关)",
+                      "toggle": true,
+                      "runtime_binding": "player_esp_enabled"
+                    },
+                    {
+                      "class": "ComboBoxString",
+                      "name": "ComboBoxString_66",
+                      "selected": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_102",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_36",
+                  "text": "自动复活(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_119",
+                  "text": "全体无限体力(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_40",
+                  "text": "自动解除卡加载(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_4",
+                  "text": "无限交互距离(关)",
+                  "toggle": true
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_PlayerStart",
+        "page": "players",
+        "title": "玩家出生点",
+        "source_file": "WBP_PlayerStart.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_PlayerStartLocation",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_PlayerStartLocation",
+                  "text": "出生点位置："
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_PlayerStartX",
+                  "text": "X:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_85",
+                  "value": 0.0,
+                  "minimum": -1000000.0,
+                  "maximum": 1000000.0
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_PlayerStartY",
+                  "text": "Y:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_169",
+                  "value": 0.0,
+                  "minimum": -1000000.0,
+                  "maximum": 1000000.0
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_PlayerStartZ",
+                  "text": "Z:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_225",
+                  "value": 0.0,
+                  "minimum": -1000000.0,
+                  "maximum": 1000000.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_Locate",
+                  "text": "定位",
+                  "toggle": false,
+                  "tooltip": "定位所选玩家当前位置，并写入出生点 XYZ"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_206",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_61",
+                  "text": "获取玩家出生点",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_58",
+                  "text": "设置玩家出生点",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_62",
+                  "text": "设置全体出生点",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_63",
+                  "text": "出生点显示(关)",
+                  "toggle": true
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_PlayerTracks",
+        "page": "players",
+        "title": "玩家轨迹",
+        "source_file": "WBP_PlayerTracks.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_138",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_80",
+                  "text": "开始记录玩家轨迹",
+                  "toggle": true,
+                  "runtime_binding": "track_recording_enabled",
+                  "state_true_text": "停止记录轨迹数据",
+                  "state_false_text": "开始记录玩家轨迹"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_81",
+                  "text": "执行记录的轨迹数据",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_83",
+                  "text": "观看记录的轨迹数据",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_82",
+                  "text": "清空记录的轨迹数据",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_19",
+              "children": [
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_2",
+                  "text": "Track_",
+                  "hint": "Track_*"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_108",
+                  "text": "加载",
+                  "toggle": false
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_3",
+                  "text": "Track_",
+                  "hint": "Track_*"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_109",
+                  "text": "保存",
+                  "toggle": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_PlayerPlay",
+        "page": "players",
+        "title": "娱乐",
+        "source_file": "WBP_PlayerPlay.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_45",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_30",
+                  "text": "自己第三人称(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_261",
+                  "children": [
+                    {
+                      "class": "Button",
+                      "name": "Button",
+                      "text": "全体旋转(关)",
+                      "toggle": true
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_2",
+                      "value": 4.0
+                    }
+                  ]
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_1",
+                  "text": "窃皮可以开门(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_145",
+                  "children": [
+                    {
+                      "class": "Button",
+                      "name": "Button_3",
+                      "text": "飞行(关)",
+                      "toggle": true
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_1",
+                      "value": 50.0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_40",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_2",
+                  "text": "进房欢迎语(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_94",
+                  "children": [
+                    {
+                      "class": "HorizontalBox",
+                      "name": "HorizontalBox_234",
+                      "children": [
+                        {
+                          "class": "EditableTextBox",
+                          "name": "EditableTextBox",
+                          "text": "",
+                          "hint": "欢迎"
+                        },
+                        {
+                          "class": "TextBlock",
+                          "name": "TextBlock_81",
+                          "text": "XXX"
+                        },
+                        {
+                          "class": "EditableTextBox",
+                          "name": "EditableTextBox_2",
+                          "text": "",
+                          "hint": "进入房间。"
+                        }
+                      ]
+                    },
+                    {
+                      "class": "HorizontalBox",
+                      "name": "HorizontalBox_177",
+                      "children": [
+                        {
+                          "class": "TextBlock",
+                          "name": "TextBlock_57",
+                          "text": "音效:"
+                        },
+                        {
+                          "class": "EditableTextBox",
+                          "name": "EditableTextBox_1",
+                          "text": "",
+                          "hint": "SoftPath"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_72",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_JumpVIP",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_7",
+                      "text": "弹跳高度"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_21",
+                      "value": 400.0
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_4",
+                      "text": "弹跳",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_5",
+                  "text": "移动复制(开)",
+                  "toggle": true
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_93",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_10",
+                  "text": "连跳速度"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox",
+                  "value": 675.0
+                },
+                {
+                  "class": "CheckBox",
+                  "name": "CheckBox_2",
+                  "text": "自动跳跃",
+                  "checked": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_6",
+                  "text": "连跳(关)",
+                  "toggle": true
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_PlayerAntiCheat",
+        "page": "players",
+        "title": "防止玩家作弊",
+        "source_file": "WBP_PlayerAntiCheat.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_105",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_144",
+                  "text": "防止玩刀(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_45",
+                  "text": "反手持非法物品(关)",
+                  "toggle": true
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_BlockVestLight",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_BlockVestLight",
+                  "text": "禁止背心灯使用(关)",
+                  "toggle": true,
+                  "tooltip": "开启后清除当前关卡所有背心灯手持 Actor；拦截新生成背心灯的 ReceiveBeginPlay 并销毁。独立于其他反作弊开关，保存状态并在切换关卡／重启后恢复。"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_65",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_33",
+                  "text": "防止改名(关)",
+                  "toggle": true
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_PreventLobbyFreeze",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_PreventLobbyFreeze",
+                  "text": "防止卡房(关)",
+                  "toggle": true
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_AntiCheatHookLogs",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_16",
+                  "text": "防止游戏崩溃(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "LogButton",
+                  "name": "Button_ViewViolationLogs",
+                  "text": "查看日志"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "maps": [
+      {
+        "id": "WBP_MAPSELECTION",
+        "page": "maps",
+        "title": "关卡切换",
+        "source_file": "WBP_MAPSELECTION.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_1",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_2",
+                  "text": "关卡:"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "地图",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_VIP_1",
+                  "text": "调整地图顺序",
+                  "toggle": false,
+                  "tooltip": "个性化功能--SEMOD Plus专属"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_5",
+                  "text": "流送",
+                  "toggle": false,
+                  "tooltip": "流送地图"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_4",
+                  "text": "加载",
+                  "toggle": false,
+                  "tooltip": "切换关卡"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_6",
+                  "text": "缓存",
+                  "toggle": false
+                }
+              ],
+              "tooltip": "加载地图"
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_MAPDATA",
+        "page": "maps",
+        "title": "地图属性",
+        "source_file": "WBP_MAPDATA.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_193",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_2",
+                  "text": "难度:"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_116",
+                  "selected": "",
+                  "runtime_binding": "difficulty_tooltip"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_70",
+                  "text": "设置",
+                  "toggle": false,
+                  "tooltip": "游戏难度设定"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_83",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_174",
+                  "text": "理智每秒减少量:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_81",
+                  "value": 0.0,
+                  "runtime_binding": "sanity_decrement_amount"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_9",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_90",
+                  "text": "55.1电梯上升下降速度:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_10",
+                  "value": 100.0,
+                  "runtime_binding": "elevator_movement_speed"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_3",
+                  "text": "最大玩家数:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox",
+                  "value": 100.0,
+                  "runtime_binding": "max_players"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_MAPTRANSFORM",
+        "page": "maps",
+        "title": "地图变换",
+        "source_file": "NativeRuntime.MapResizerAnchorTransform",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_MapTransform",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_MapLocation",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapLocation",
+                  "text": "位置:"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapLocationX",
+                  "text": "X"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_LocationX",
+                  "value": 0.0,
+                  "runtime_binding": "map_transform_location_x"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapLocationY",
+                  "text": "Y"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_LocationY",
+                  "value": 0.0,
+                  "runtime_binding": "map_transform_location_y"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapLocationZ",
+                  "text": "Z"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_LocationZ",
+                  "value": 0.0,
+                  "runtime_binding": "map_transform_location_z"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_MapRotation",
+              "tooltip": "整张地图围绕同一个Pivot旋转。X=Pitch，Y=Yaw，Z=Roll。",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapRotation",
+                  "text": "旋转:"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapRotationX",
+                  "text": "X(Pitch)"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_RotationX",
+                  "value": 0.0,
+                  "runtime_binding": "map_transform_rotation_x"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapRotationY",
+                  "text": "Y(Yaw)"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_RotationY",
+                  "value": 0.0,
+                  "runtime_binding": "map_transform_rotation_y"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapRotationZ",
+                  "text": "Z(Roll)"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_RotationZ",
+                  "value": 0.0,
+                  "runtime_binding": "map_transform_rotation_z"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_MapScale",
+              "tooltip": "按 XYZ 分别缩放，范围 -5 到 5；支持负缩放和 0 缩放。",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapScale",
+                  "text": "整体大小:"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapScaleX",
+                  "text": "X"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_ScaleX",
+                  "value": 1.0,
+                  "runtime_binding": "map_transform_scale_x"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapScaleY",
+                  "text": "Y"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_ScaleY",
+                  "value": 1.0,
+                  "runtime_binding": "map_transform_scale_y"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapScaleZ",
+                  "text": "Z"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_ScaleZ",
+                  "value": 1.0,
+                  "runtime_binding": "map_transform_scale_z"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_MapPivotMode",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapPivotMode",
+                  "text": "旋转/缩放中心:"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBox_PivotMode",
+                  "selected": "map_center",
+                  "runtime_binding": "map_transform_pivot_mode"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_MapPivot",
+              "tooltip": "选择“自定义”时使用。",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapPivot",
+                  "text": "自定义中心:"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapPivotX",
+                  "text": "X"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_PivotX",
+                  "value": 0.0,
+                  "runtime_binding": "map_transform_pivot_x"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapPivotY",
+                  "text": "Y"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_PivotY",
+                  "value": 0.0,
+                  "runtime_binding": "map_transform_pivot_y"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MapPivotZ",
+                  "text": "Z"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_PivotZ",
+                  "value": 0.0,
+                  "runtime_binding": "map_transform_pivot_z"
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_MapTransformState",
+              "text": "状态: ",
+              "runtime_binding": "map_transform_state",
+              "runtime_prefix": "状态: "
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_MapTransformApply",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_Apply",
+                  "text": "应用地图变换",
+                  "toggle": false,
+                  "tooltip": "应用当前位移、旋转和缩放。"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_Restore",
+                  "text": "恢复原地图",
+                  "toggle": false,
+                  "tooltip": "恢复地图变换。"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_MAPFUNC",
+        "page": "maps",
+        "title": "地图功能",
+        "source_file": "WBP_MAPFUNC.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button",
+                  "text": "切换到上一个视图模式",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_3",
+                  "text": "切换到下一个视图模式",
+                  "toggle": false
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_ViewMode",
+                  "text": "",
+                  "tooltip": "选择 UE4 视图模式"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_ViewMode",
+                  "text": "切换视图模式",
+                  "toggle": false,
+                  "tooltip": "切换到下拉框中选择的 UE4 视图模式"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_268",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_117",
+                  "text": "无摔落伤害(关)",
+                  "toggle": true,
+                  "runtime_binding": "no_fall_damage_enabled"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_65",
+                  "text": "笼子下水",
+                  "toggle": false,
+                  "tooltip": "海洋笼子直接下水"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_1",
+                  "text": "过山车开始计时",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_2",
+                  "text": "杀人小丑激活",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_96",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_98",
+                  "text": "深海快船初始化",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_99",
+                  "text": "酒店开门",
+                  "toggle": false,
+                  "tooltip": "开第一个门"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_100",
+                  "text": "酒店开锁",
+                  "toggle": false,
+                  "tooltip": "解锁并打开第二个门"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_54",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_72",
+                  "text": "Level94切换白天黑夜",
+                  "toggle": false,
+                  "tooltip": "当前为白天"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_9",
+                  "text": "跳过Bunker动画(关)",
+                  "toggle": true,
+                  "runtime_binding": "skip_bunker_animation_enabled"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_71",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_7",
+                  "text": "解锁3999游戏机",
+                  "toggle": false,
+                  "tooltip": "下次进入3999时生效"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_AI",
+        "page": "maps",
+        "title": "AI",
+        "source_file": "WBP_AI.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "Button",
+              "name": "Button_64",
+              "text": "增加AI移动路径(实体任何图都能动)",
+              "toggle": false,
+              "tooltip": "可能需要点2次才能生效"
+            }
+          ]
+        }
+      }
+    ],
+    "actors": [
+      {
+        "id": "WBP_SpawnActor",
+        "page": "actors",
+        "title": "Actor生成",
+        "source_file": "WBP_SpawnActor.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_157",
+                  "text": "位置:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_1",
+                  "value": 0.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_2",
+                  "value": 0.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_3",
+                  "value": 0.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_15",
+                  "text": "定位",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_2",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_443",
+                  "text": "大小:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_4",
+                  "value": 1.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_5",
+                  "value": 1.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_6",
+                  "value": 1.0
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_25",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_4",
+                  "text": "实体:"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString",
+                  "selected": ""
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_3",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_3",
+                  "text": "生成",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_70",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_532",
+                  "text": "生成的实体:"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_193",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_16",
+                  "text": "删除",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_106",
+                  "text": "收录",
+                  "toggle": false
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_23",
+                  "text": "速度:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox",
+                  "value": 0.0,
+                  "runtime_binding": "entity_movement_speed"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_6",
+                  "text": "设置",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_13",
+              "text": "物品生成"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_103",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_6",
+                  "text": "物品:"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_98",
+                  "selected": ""
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_140",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_84",
+                      "text": "物品数量:"
+                    },
+                    {
+                      "class": "SpinBox",
+                      "name": "SpinBox_161",
+                      "value": 0.0
+                    }
+                  ]
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_17",
+                  "text": "生成",
+                  "toggle": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_SpawnObject",
+        "page": "actors",
+        "title": "物件生成",
+        "source_file": "WBP_SpawnObject.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_14",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_121",
+                  "text": "位置:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_14",
+                  "value": 0.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_15",
+                  "value": 0.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_16",
+                  "value": 0.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_102",
+                  "text": "定位",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_15",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_123",
+                  "text": "大小:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_17",
+                  "value": 1.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_18",
+                  "value": 1.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_19",
+                  "value": 1.0
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_18",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_128",
+                  "text": "旋转:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_20",
+                  "value": 0.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_108",
+                  "value": 0.0
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_22",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_16",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_14",
+                  "text": "Spawn:"
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_1",
+                  "text": "",
+                  "hint": "Filter options"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_5",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_104",
+                  "text": "生成",
+                  "toggle": false
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_1",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button",
+                  "text": "生成",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_53",
+              "text": "批量生成物件"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_3",
+                  "text": "行长度:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_1",
+                  "value": 1.0
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_4",
+                  "text": "列长度:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_2",
+                  "value": 1.0
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_5",
+                  "text": "行间隔:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_3",
+                  "value": 1.0
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_7",
+                  "text": "列间隔:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_4",
+                  "value": 1.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_1",
+                  "text": "批量生成选中",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_12",
+              "text": "静态网格体"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_1",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_15",
+                  "text": "Spawn:"
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox",
+                  "text": "",
+                  "hint": "Filter options"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_4",
+                  "text": "生成静态网格体",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_2",
+              "text": "自定义生成"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_433",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_369",
+                  "text": "命名:"
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_122",
+                  "text": "",
+                  "hint": "Actor命名"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_132",
+                  "text": "收录准心actor类到列表",
+                  "toggle": false
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_68",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_133",
+                  "text": "生成",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_134",
+                  "text": "移出",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_10",
+              "text": "管理生成的物件"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_17",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_125",
+                  "text": "生成的物件:"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_6",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_105",
+                  "text": "删除",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_107",
+                  "text": "收录",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_2",
+                  "text": "全部删除",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_3",
+                  "text": "全部收录",
+                  "toggle": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_ItemOpt",
+        "page": "actors",
+        "title": "Actor操作",
+        "source_file": "WBP_ItemOpt.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_3",
+              "children": [
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_1",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_23",
+                  "text": "添加",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_91",
+                  "text": "全员添加",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_24",
+                  "text": "丢出",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_18",
+                  "text": "生成",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_92",
+                  "text": "全员生成",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_71",
+                  "text": "使用",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_93",
+                  "text": "全员使用",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_92",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_39",
+                  "text": "清理全图物品",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_41",
+                  "text": "清理全图实体",
+                  "toggle": false
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_127",
+                  "children": [
+                    {
+                      "class": "Button",
+                      "name": "Button_4",
+                      "text": "实体透视(关)",
+                      "toggle": true,
+                      "runtime_binding": "entity_esp_enabled"
+                    },
+                    {
+                      "class": "ComboBoxString",
+                      "name": "ComboBoxString_66",
+                      "selected": "",
+                      "runtime_binding": "entity_esp_color_index"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_Test5555",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_Test5555",
+                  "text": "测试5555",
+                  "toggle": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_UDWeather",
+        "page": "actors",
+        "title": "UDW天气相关",
+        "source_file": "WBP_UDWeather.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_75",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_244",
+                  "children": [
+                    {
+                      "class": "Button",
+                      "name": "Button_146",
+                      "text": "生成UDW",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_148",
+                      "text": "闪电生成",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_182",
+                  "children": [
+                    {
+                      "class": "ComboBoxString",
+                      "name": "ComboBoxString_75",
+                      "selected": ""
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_147",
+                      "text": "设置天气",
+                      "toggle": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_AMSE",
+        "page": "actors",
+        "title": "ActorMapSEDET自定义地图",
+        "source_file": "WBP_AMSE.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_146",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_245",
+                  "children": [
+                    {
+                      "class": "ComboBoxString",
+                      "name": "ComboBoxString_88",
+                      "selected": ""
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_7",
+                      "text": "去重",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_88",
+                      "text": "移除",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_85",
+                      "text": "销毁",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_10",
+                      "text": "销毁A",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_90",
+                      "text": "全销毁",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_89",
+                      "text": "全移除",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_87",
+                      "text": "收录",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_13",
+                  "children": [
+                    {
+                      "class": "EditableTextBox",
+                      "name": "EditableTextBox",
+                      "text": "AMSE_",
+                      "hint": "AMSE_*"
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_86",
+                      "text": "保存",
+                      "toggle": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_75",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button",
+                  "text": "定位选点A",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_1",
+                  "text": "定位选点B",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_2",
+                  "text": "全部销毁",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_3",
+                  "text": "全部销毁a",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_4",
+                  "text": "全部收录",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_6",
+                  "text": "移动",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_5",
+                  "text": "移动A",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_89",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_116",
+                  "children": [
+                    {
+                      "class": "EditableTextBox",
+                      "name": "EditableTextBox_92",
+                      "text": "AMSE_",
+                      "hint": "AMSE_*"
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_84",
+                      "text": "加载",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_183",
+                  "children": [
+                    {
+                      "class": "EditableTextBox",
+                      "name": "EditableTextBox_1",
+                      "text": "AMB_",
+                      "hint": "AMB_*"
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_9",
+                      "text": "升级为",
+                      "toggle": false
+                    },
+                    {
+                      "class": "EditableTextBox",
+                      "name": "EditableTextBox_2",
+                      "text": "AMSE_",
+                      "hint": "AMSE_*"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_20",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_68",
+                  "children": [
+                    {
+                      "class": "EditableTextBox",
+                      "name": "EditableTextBox_4",
+                      "text": "AMSE_",
+                      "hint": "AMSE_*"
+                    },
+                    {
+                      "class": "ComboBoxString",
+                      "name": "地图_1",
+                      "selected": ""
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_114",
+                      "text": "加入自动加载列表",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_179",
+                  "children": [
+                    {
+                      "class": "ComboBoxString",
+                      "name": "ComboBoxString_76",
+                      "selected": ""
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_115",
+                      "text": "移出自动加载列表",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "CheckBox",
+                  "name": "CheckBox_111",
+                  "text": "自动加载",
+                  "checked": false,
+                  "runtime_binding": "amse_auto_load_enabled"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "other": [
+      {
+        "id": "WBP_SEMOD_OtherMenu",
+        "page": "other",
+        "title": "其它功能",
+        "source_file": "WBP_SEMOD_OtherMenu.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_46",
+          "children": [
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_3",
+              "text": "飞行"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_112",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_226",
+                  "text": "飞行距离: "
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_72",
+                  "value": 15.0
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_418",
+              "text": ""
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_10",
+              "text": "字幕提示(对全员有效)"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_224",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_195",
+                  "text": "字幕提示:"
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_5",
+                  "text": "",
+                  "hint": "输入提示内容"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_201",
+                  "text": "显示时间:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_21",
+                  "value": 3.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_157",
+                  "text": "提示",
+                  "toggle": false
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_1",
+                  "value": 3.0
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_12",
+                  "text": "定时消息(关)",
+                  "toggle": true
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_26",
+              "text": ""
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_136",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_27",
+                  "text": "聊天框消息预设:"
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_2",
+                  "text": "",
+                  "hint": "输入消息内容"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_14",
+                  "text": "+",
+                  "toggle": false
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_15",
+                  "text": "-",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock",
+              "text": ""
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_4",
+              "text": "聊天框相关"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_91",
+              "children": [
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_64",
+                  "text": "",
+                  "hint": ""
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_1",
+                  "text": "",
+                  "hint": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_94",
+                  "text": "发送",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_47",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_95",
+                  "text": "移除所有消息",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_96",
+                  "text": "聊天框显示隐藏",
+                  "toggle": true,
+                  "runtime_binding": "chat_visible",
+                  "state_true_text": "聊天框显示隐藏",
+                  "state_false_text": "聊天框显示隐藏"
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_2",
+              "text": ""
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_5",
+              "text": "其它杂类功能"
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_169",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button",
+                  "text": "Actor卡片(不显示)",
+                  "toggle": true,
+                  "runtime_binding": "actor_card_visible",
+                  "state_true_text": "Actor卡片(显示)",
+                  "state_false_text": "Actor卡片(不显示)"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_10",
+                  "text": "信号枪打飞玩家(关)",
+                  "toggle": true,
+                  "runtime_binding": "flare_pull_enabled"
+                },
+                {
+                  "class": "CheckBox",
+                  "name": "CheckBox_415",
+                  "text": "可打飞实体",
+                  "checked": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_9",
+                  "text": "BOOM",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_9",
+              "text": ""
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_210",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_1",
+                  "text": "名字打字机(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_2",
+                  "text": "皮肤RGB(关)",
+                  "toggle": true,
+                  "runtime_binding": "skin_rgb_enabled"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_11",
+                  "text": "无限开枪(关)",
+                  "toggle": true
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_6",
+              "text": ""
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_89",
+              "children": [
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_184",
+                  "children": [
+                    {
+                      "class": "ComboBoxString",
+                      "name": "ComboBoxString_3",
+                      "selected": ""
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_4",
+                      "text": "刷新",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_5",
+                      "text": "加入会话",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_269",
+                  "children": [
+                    {
+                      "class": "TextBlock",
+                      "name": "TextBlock_14",
+                      "text": "会话ID:"
+                    },
+                    {
+                      "class": "EditableTextBox",
+                      "name": "EditableTextBox",
+                      "text": "",
+                      "hint": "steam://joinlobby/1943950/"
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_6",
+                      "text": "获取",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_19",
+                      "text": "复制",
+                      "toggle": false
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_7",
+                      "text": "加入",
+                      "toggle": false
+                    }
+                  ]
+                },
+                {
+                  "class": "HorizontalBox",
+                  "name": "HorizontalBox_201",
+                  "children": [
+                    {
+                      "class": "EditableTextBox",
+                      "name": "EditableTextBox_7",
+                      "text": "",
+                      "hint": "steamid"
+                    },
+                    {
+                      "class": "Button",
+                      "name": "Button_22",
+                      "text": "加入",
+                      "toggle": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_22",
+              "text": ""
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_23",
+                  "text": "最大进房人数: "
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox",
+                  "value": 16.0
+                }
+              ]
+            },
+            {
+              "class": "TextBlock",
+              "name": "TextBlock_24",
+              "text": ""
+            },
+            {
+              "class": "Button",
+              "name": "Button_13",
+              "text": "启动SECOMMAND编辑器",
+              "toggle": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "SEMOD_ServerBrowser",
+        "page": "other",
+        "title": "服务器",
+        "source_file": "SEMOD_ServerBrowser.native",
+        "body": {
+          "class": "VerticalBox",
+          "name": "ServerBrowserHost",
+          "children": []
+        }
+      }
+    ],
+    "mod_settings": [
+      {
+        "id": "WBP_ModSettings",
+        "page": "mod_settings",
+        "title": "模组按键设置",
+        "source_file": "WBP_ModSettings.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_652",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_231",
+                  "text": "打开菜单按键:"
+                },
+                {
+                  "class": "InputKeySelector",
+                  "name": "InputKeySelector_70",
+                  "no_key_text": "请选择",
+                  "escape_keys": [
+                    "Escape"
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_1042",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_334",
+                  "text": "销毁actor键:"
+                },
+                {
+                  "class": "InputKeySelector",
+                  "name": "InputKeySelector_177",
+                  "no_key_text": "请选择",
+                  "escape_keys": [
+                    "Escape"
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_243",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_159",
+                  "text": "飞行键:"
+                },
+                {
+                  "class": "InputKeySelector",
+                  "name": "InputKeySelector",
+                  "no_key_text": "请选择",
+                  "escape_keys": [
+                    "Escape"
+                  ]
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_2",
+                  "text": "销毁所有实体:"
+                },
+                {
+                  "class": "InputKeySelector",
+                  "name": "InputKeySelector_1",
+                  "no_key_text": "请选择",
+                  "escape_keys": [
+                    "Escape"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "WBP_ModOPTSettings",
+        "page": "mod_settings",
+        "title": "模组功能设置",
+        "source_file": "WBP_ModOPTSettings.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_84",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_134",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_60",
+                  "text": "防炸房(关)",
+                  "toggle": true,
+                  "runtime_binding": "anti_room_crash_enabled"
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_173",
+                  "text": "限制物品数量:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_91",
+                  "value": 500.0
+                },
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_64",
+                  "text": "当前物品数量: 0",
+                  "runtime_binding": "current_item_count",
+                  "runtime_prefix": "当前物品数量: "
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_86",
+              "children": [
+                {
+                  "class": "CheckBox",
+                  "name": "CheckBox_4",
+                  "text": "跳过启动动画",
+                  "checked": false
+                },
+                {
+                  "class": "CheckBox",
+                  "name": "CheckBox",
+                  "text": "多人房间创建",
+                  "checked": false
+                },
+                {
+                  "class": "CheckBox",
+                  "name": "CheckBox_2",
+                  "text": "修复房间名中文显示",
+                  "checked": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_MaxRoomPlayers",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_MaxRoomPlayers",
+                  "text": "锁定最大房间人数:"
+                },
+                {
+                  "class": "SpinBox",
+                  "name": "SpinBox_MaxRoomPlayers",
+                  "value": 16.0,
+                  "runtime_binding": "max_room_players"
+                },
+                {
+                  "class": "CheckBox",
+                  "name": "CheckBox_MaxRoomPlayers",
+                  "text": "锁定最大房间人数",
+                  "tooltip": "仅房主生效；人数包含房主。达到上限后拒绝新玩家，已在场玩家不受影响。",
+                  "checked": false,
+                  "runtime_binding": "max_room_players_locked"
+                },
+                {
+                  "class": "CheckBox",
+                  "name": "CheckBox_MaxRoomPlayersAutoBlacklist",
+                  "text": "超员拒绝入场并加入黑名单",
+                  "checked": false,
+                  "runtime_binding": "max_room_players_auto_blacklist"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_90",
+              "children": [
+                {
+                  "class": "TextBlock",
+                  "name": "TextBlock_16",
+                  "text": "黑名单:"
+                },
+                {
+                  "class": "ComboBoxString",
+                  "name": "ComboBoxString_100",
+                  "selected": ""
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_76",
+                  "text": "移出",
+                  "toggle": false
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_75",
+                  "text": "拉入",
+                  "toggle": false
+                },
+                {
+                  "class": "EditableTextBox",
+                  "name": "EditableTextBox_122",
+                  "text": "",
+                  "hint": "SteamID64"
+                },
+                {
+                  "class": "Button",
+                  "name": "Button",
+                  "text": "拉入",
+                  "toggle": false
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_80",
+              "children": [
+                {
+                  "class": "Button",
+                  "name": "Button_103",
+                  "text": "游戏帧数优化(关)",
+                  "toggle": true
+                },
+                {
+                  "class": "Button",
+                  "name": "Button_1",
+                  "text": "最高画质(关)",
+                  "toggle": true
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "SEMOD_AntiLag",
+        "page": "mod_settings",
+        "title": "防卡顿",
+        "source_file": "SEMOD_AntiLag.native",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_AntiLag",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_AntiLag_Shared",
+              "children": [
+                {
+                  "class": "CheckBox",
+                  "name": "Button_Shared",
+                  "text": "防止自己和房员卡顿",
+                  "checked": false,
+                  "runtime_binding": "anti_lag_shared_enabled"
+                }
+              ]
+            },
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_AntiLag_Self",
+              "children": [
+                {
+                  "class": "CheckBox",
+                  "name": "Button_Self",
+                  "text": "防止自己卡顿",
+                  "checked": false,
+                  "runtime_binding": "anti_lag_self_enabled"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "SEMOD_GameControl",
+        "page": "mod_settings",
+        "title": "游戏控制",
+        "source_file": "SEMODV3_CreditsMenu.json",
+        "body": {
+          "class": "VerticalBox",
+          "name": "VerticalBox_GameControl",
+          "children": [
+            {
+              "class": "HorizontalBox",
+              "name": "HorizontalBox_AllowMidJoin",
+              "children": [
+                {
+                  "class": "CheckBox",
+                  "name": "CheckBox_AllowMidJoin",
+                  "text": "是否允许中途加入",
+                  "checked": false,
+                  "runtime_binding": "allow_midgame_join",
+                  "tooltip": "允许玩家在游戏已经开始后中途加入房间。"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "openclaw": [
+      {
+        "id": "SEMODV3_OpenClaw",
+        "page": "openclaw",
+        "title": "OpenClaw",
+        "source_file": "SEMODV3_OpenClaw.json",
+        "body": {
+          "class": "CanvasPanel",
+          "name": "CanvasPanel_0",
+          "children": [
+            {
+              "class": "Border",
+              "name": "Border_46",
+              "children": [
+                {
+                  "class": "ScrollBox",
+                  "name": "ScrollBox_292",
+                  "children": [
+                    {
+                      "class": "CanvasPanel",
+                      "name": "CanvasPanel_2",
+                      "children": [
+                        {
+                          "class": "VerticalBox",
+                          "name": "AIMessagesVerticalBox_33"
+                        },
+                        {
+                          "class": "TextBlock",
+                          "name": "TextBlock_44",
+                          "text": "欢迎 SEMOD Plus 或更高档位用户使用您的 AI 助手 OpenClaw"
+                        },
+                        {
+                          "class": "MultiLineEditableTextBox",
+                          "name": "MultiLineEditableTextBox_177",
+                          "text": "",
+                          "hint": "(暂不支持多行，多行会有显示BUG)"
+                        },
+                        {
+                          "class": "MultiLineEditableTextBox",
+                          "name": "TESTQS",
+                          "text": "",
+                          "hint": ""
+                        },
+                        {
+                          "class": "Button",
+                          "name": "Button_27",
+                          "text": "发送",
+                          "toggle": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "combo_bindings": {
+    "WBP_SpawnActor.ComboBoxString": "entity_classes",
+    "WBP_SpawnActor.ComboBoxString_3": "runtime_behavior_trees",
+    "WBP_SpawnActor.ComboBoxString_98": "dropped_items",
+    "WBP_ItemOpt.ComboBoxString_1": "dropped_items",
+    "WBP_ItemOpt.ComboBoxString_66": "colors",
+    "WBP_ItemOpt.ComboBoxString_2": "hand_items",
+    "WBP_ItemOpt.ComboBoxString_8": "itemopt_special_classes",
+    "WBP_SpawnObject.ComboBoxString_5": "actor_classes",
+    "WBP_SpawnObject.ComboBoxString_1": "object_classes",
+    "WBP_SpawnObject.ComboBoxString": "static_meshes",
+    "WBP_SpawnObject.ComboBoxString_68": "runtime_collected_classes",
+    "WBP_SpawnObject.ComboBoxString_6": "runtime_spawned_objects",
+    "WBP_PlayerModels.ComboBoxString_1": "sounds",
+    "WBP_PlayerModels.ComboBoxString": "runtime_player_skins",
+    "WBP_MAPSELECTION.地图": "maps",
+    "WBP_MAPDATA.ComboBoxString_116": "difficulties",
+    "WBP_UDWeather.ComboBoxString_75": "weather_types",
+    "WBP_AMSE.地图_1": "amse_maps",
+    "WBP_AMSE.ComboBoxString_88": "runtime_world_actors",
+    "WBP_AMSE.ComboBoxString_76": "runtime_amse_autoload",
+    "WBP_PlayerLocalition.ComboBoxString_3": "runtime_location_characters",
+    "WBP_SEMOD_OtherMenu.ComboBoxString_3": "runtime_sessions",
+    "WBP_SEMOD_OtherMenu.ComboBoxString": "runtime_chat_presets",
+    "WBP_ModOPTSettings.ComboBoxString_100": "runtime_player_blacklist",
+    "WBP_PlayerModels.ComboBoxString_66": "colors",
+    "WBP_SpawnActor.ComboBoxString_193": "runtime_spawned_entities",
+    "WBP_MAPFUNC.ComboBoxString_ViewMode": "view_modes",
+    "WBP_MAPTRANSFORM.ComboBox_PivotMode": "map_transform_pivot_modes"
+  },
+  "source_hidden_controls": [
+    {
+      "object": "HorizontalBox_1",
+      "class": "HorizontalBox",
+      "visibility": "ESlateVisibility::Collapsed",
+      "label": "编辑该玩家背包",
+      "source_file": "WBP_PlayerModels.json"
+    },
+    {
+      "object": "CanvasPanel_0",
+      "class": "CanvasPanel",
+      "visibility": "ESlateVisibility::Collapsed",
+      "label": "▽",
+      "source_file": "WBP_PlayerVoice.json"
+    },
+    {
+      "object": "Button_140",
+      "class": "Button",
+      "visibility": "ESlateVisibility::Collapsed",
+      "label": "喂骨盗",
+      "source_file": "WBP_SpawnActor.json"
+    },
+    {
+      "object": "CheckBox_415",
+      "class": "CheckBox",
+      "visibility": "ESlateVisibility::Collapsed",
+      "label": "物理",
+      "source_file": "WBP_SpawnActor.json"
+    },
+    {
+      "object": "Button_141",
+      "class": "Button",
+      "visibility": "ESlateVisibility::Collapsed",
+      "label": "喂骨盗",
+      "source_file": "WBP_SpawnObject.json"
+    },
+    {
+      "object": "Button_2",
+      "class": "Button",
+      "visibility": "ESlateVisibility::Collapsed",
+      "label": "操控2",
+      "source_file": "WBP_ItemOpt.json"
+    },
+    {
+      "object": "Button_8",
+      "class": "Button",
+      "visibility": "ESlateVisibility::Collapsed",
+      "label": "全收录",
+      "source_file": "WBP_AMSE.json"
+    },
+    {
+      "object": "Button_3",
+      "class": "Button",
+      "visibility": "ESlateVisibility::Collapsed",
+      "label": "信号枪打出烟花(关)",
+      "source_file": "WBP_SEMOD_OtherMenu.json"
+    }
+  ]
+}

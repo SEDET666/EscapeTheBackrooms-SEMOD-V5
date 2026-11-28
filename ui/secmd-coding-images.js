@@ -1,0 +1,27 @@
+(function(root){
+  'use strict';
+  // Local raster attachments only. Never resolve remote URLs or clipboard HTML.
+  const limits={count:4,fileBytes:20*1024*1024,imageBytes:600*1024,totalBytes:900*1024,edge:2048,pixels:40000000};
+  function mime(b){if(b[0]===137&&b[1]===80&&b[2]===78&&b[3]===71&&b[4]===13&&b[5]===10&&b[6]===26&&b[7]===10)return 'image/png';if(b[0]===255&&b[1]===216&&b[2]===255)return 'image/jpeg';if(String.fromCharCode(...b.slice(0,4))==='RIFF'&&String.fromCharCode(...b.slice(8,12))==='WEBP')return 'image/webp';throw Error('仅支持 PNG、JPEG、WebP 图片；不支持 SVG、GIF 或网页内容');}
+  function dimensions(b,type){const v=new DataView(b.buffer,b.byteOffset,b.byteLength);let w=0,h=0;
+    if(type==='image/png'&&b.length>=24){w=v.getUint32(16);h=v.getUint32(20);}
+    else if(type==='image/webp'&&b.length>=30){const chunk=String.fromCharCode(...b.slice(12,16));if(chunk==='VP8X'){w=1+b[24]+b[25]*256+b[26]*65536;h=1+b[27]+b[28]*256+b[29]*65536;}else if(chunk==='VP8 '){w=v.getUint16(26,true)&16383;h=v.getUint16(28,true)&16383;}else if(chunk==='VP8L'&&b[20]===47){w=1+((b[21]|b[22]<<8)&16383);h=1+((b[22]>>6|b[23]<<2|b[24]<<10)&16383);}}
+    else if(type==='image/jpeg'){let i=2;while(i+4<b.length){if(b[i++]!==255)break;while(b[i]===255)i++;const marker=b[i++];if(marker===217||marker===218)break;if(marker===1||marker>=208&&marker<=215)continue;const size=v.getUint16(i);if(size<2||i+size>b.length)break;if([192,193,194,195,197,198,199,201,202,203,205,206,207].includes(marker)&&size>=8){h=v.getUint16(i+3);w=v.getUint16(i+5);break;}i+=size;}}
+    if(!w||!h||w>32768||h>32768||w*h>limits.pixels)throw Error('图片尺寸无效或超过 4000 万像素，请先裁剪图片');return {width:w,height:h};
+  }
+  function dataUrl(bytes,type){let text='';for(let i=0;i<bytes.length;i+=16384)text+=String.fromCharCode(...bytes.subarray(i,i+16384));return 'data:'+type+';base64,'+root.btoa(text);}
+  function parse(url){if(typeof url!=='string'||url.length>limits.imageBytes*4/3+100)throw Error('图片数据过大或无效');const m=/^data:(image\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/]+={0,2})$/.exec(url);if(!m||m[2].length%4)throw Error('图片必须是本地 PNG、JPEG、WebP 数据');const raw=root.atob(m[2]),bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));if(bytes.length>limits.imageBytes||mime(bytes)!==m[1])throw Error('图片类型或大小校验失败');const size=dimensions(bytes,m[1]);if(Math.max(size.width,size.height)>limits.edge)throw Error('图片需要先缩放后再发送');return {type:m[1],bytes:bytes.length,...size,base64:m[2]};}
+  function validate(image){if(!image||typeof image.id!=='string'||(!/^[a-zA-Z0-9][\w-]{0,99}$/.test(image.id)||['constructor','prototype'].includes(image.id)))throw Error('图片标识无效');const info=parse(image.data_url);if(image.width!==info.width||image.height!==info.height||image.type!==info.type||image.bytes!==info.bytes)throw Error('图片信息与实际内容不匹配');return image;}
+  function metadata(image){return {id:image.id,name:String(image.name||'图片').slice(0,180),type:image.type,width:image.width,height:image.height,bytes:image.bytes};}
+  function group(images){if(!Array.isArray(images)||images.length>limits.count)throw Error('每次最多添加 4 张图片');const seen=new Set();let bytes=0;for(const image of images){validate(image);if(seen.has(image.id))throw Error('图片标识重复');seen.add(image.id);bytes+=image.bytes;}if(bytes>limits.totalBytes)throw Error('本次图片总大小超过 900KB，请减少图片或先裁剪');return images;}
+  async function prepare(file){if(!file||!Number.isFinite(file.size)||file.size<=0||file.size>limits.fileBytes)throw Error('原始图片须大于 0 且不超过 20MB');const bytes=new Uint8Array(await file.arrayBuffer()),type=mime(bytes);if(bytes.length>limits.fileBytes)throw Error('原始图片超过 20MB');dimensions(bytes,type);const url=dataUrl(bytes,type),image=new root.Image();
+    await new Promise((resolve,reject)=>{image.onload=resolve;image.onerror=()=>reject(Error('图片无法解码，请重新保存为 PNG、JPEG 或 WebP'));image.src=url;});
+    const w=image.naturalWidth,h=image.naturalHeight;if(!w||!h||w*h>limits.pixels)throw Error('图片尺寸过大，请先裁剪');let output;
+    if(type==='image/png'&&Math.max(w,h)<=limits.edge&&bytes.length<=limits.imageBytes)output=url;
+    else{const canvas=document.createElement('canvas');let chosen='';try{for(const edge of [2048,1536,1024]){const scale=Math.min(1,edge/Math.max(w,h));canvas.width=Math.max(1,Math.round(w*scale));canvas.height=Math.max(1,Math.round(h*scale));const ctx=canvas.getContext('2d');if(!ctx)throw Error('无法处理图片');ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(image,0,0,canvas.width,canvas.height);const png=canvas.toDataURL('image/png');if(png.length<=limits.imageBytes*4/3+30){chosen=png;break;}ctx.globalCompositeOperation='destination-over';ctx.fillStyle='#ffffff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.globalCompositeOperation='source-over';for(const q of [.9,.8,.65,.5]){const jpg=canvas.toDataURL('image/jpeg',q);if(jpg.length<=limits.imageBytes*4/3+30){chosen=jpg;break;}}if(chosen)break;}if(!chosen)throw Error('图片压缩后仍过大，请裁剪关键区域后添加');output=chosen;}finally{canvas.width=canvas.height=1;}}
+    const info=parse(output);return validate({id:root.crypto.randomUUID(),name:String(file.name||'粘贴截图.png').slice(0,180),type:info.type,width:info.width,height:info.height,bytes:info.bytes,data_url:output});
+  }
+  function resolve(ids,store){if(!Array.isArray(ids))return [];return group(ids.map(id=>{if(!Object.hasOwn(store||{},id))throw Error('会话图片缺失，请重新添加后发送');return store[id];}));}
+  root.SECMDCodingImages={limits,prepare,validate,metadata,group,resolve,parse};
+  if(typeof module==='object'&&module.exports)module.exports=root.SECMDCodingImages;
+})(globalThis);
