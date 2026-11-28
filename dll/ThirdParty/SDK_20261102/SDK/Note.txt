@@ -1,0 +1,1 @@
+Due to the large file size, please use the Dumper8 tool to dump the game SDK from EscapeTheBackrooms and place it in this folder for compilation. 
