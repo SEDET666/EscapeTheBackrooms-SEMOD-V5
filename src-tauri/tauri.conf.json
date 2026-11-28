@@ -1,0 +1,103 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SEMOD免费版",
+  "version": "5.23.0",
+  "identifier": "top.sedet.semod.free",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "dragDropEnabled": false,
+        "title": "SEMOD免费版 5.23",
+        "width": 1320,
+        "height": 860,
+        "minWidth": 1020,
+        "minHeight": 680,
+        "resizable": true,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "center": true
+      },
+      {
+        "label": "secommand",
+        "dragDropEnabled": false,
+        "title": "SECOMMAND 编辑器",
+        "url": "secommand.html",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 1080,
+        "minHeight": 680,
+        "resizable": true,
+        "decorations": false,
+        "transparent": false,
+        "alwaysOnTop": true,
+        "visible": false,
+        "center": true
+      },
+      {
+        "label": "secmd-docs",
+        "title": "SECOMMAND 文档",
+        "url": "secmd-docs.html",
+        "width": 1000,
+        "height": 780,
+        "minWidth": 600,
+        "minHeight": 400,
+        "visible": false,
+        "alwaysOnTop": true
+      },
+      {
+        "label": "plugin-preview",
+        "title": "SEPLUG 模拟加载",
+        "url": "plugin-preview.html",
+        "width": 1000,
+        "height": 700,
+        "minWidth": 600,
+        "minHeight": 400,
+        "visible": false,
+        "alwaysOnTop": true
+      },
+      {
+        "label": "actor-card",
+        "title": "SEMOD Actor Card",
+        "url": "actor_card.html",
+        "width": 675,
+        "height": 300,
+        "resizable": false,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "focus": false,
+        "visible": false,
+        "shadow": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self' ipc: http://ipc.localhost; img-src 'self' ipc: http://ipc.localhost data:; connect-src 'self' ipc: http://ipc.localhost https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; worker-src 'self'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "resources": [
+      "../SEMOD4.dll",
+      "../SEMOD_EOSSDK-Win64-Shipping.dll",
+      "../SEMOD_Free_Data"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

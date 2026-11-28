@@ -1,0 +1,31 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "SEMOD V5 desktop permissions",
+  "windows": [
+    "main",
+    "secommand",
+    "actor-card",
+    "secmd-docs",
+    "plugin-preview"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-close",
+    "core:window:allow-hide",
+    "core:window:deny-show",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-always-on-top",
+    "core:window:allow-minimize",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-set-focus",
+    "core:window:allow-set-ignore-cursor-events",
+    "core:window:allow-outer-position",
+    "core:window:allow-inner-size",
+    "core:window:allow-is-maximized",
+    "core:window:allow-set-position",
+    "core:window:allow-set-size",
+    "core:event:allow-emit",
+    "core:event:allow-listen"
+  ]
+}

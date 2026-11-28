@@ -1,0 +1,19 @@
+{
+  "sdk": "Dumper8 SDK_20261102 / UE4.27.2 EscapeTheBackrooms",
+  "sdk_root": "dll/ThirdParty/SDK_20261102",
+  "files": 1904,
+  "source_bytes": 39449392,
+  "archive_sha256": "451ee26c23909f3a0e88295fff0acbdfe90fc0b01f2d39932cfaa0a4bc1b7767",
+  "ripgrep_version": "15.2.0",
+  "ripgrep_sha256": "af819438b6fbb09134309a45976cc2fe4845b42d87e5690c846d27fc46377016",
+  "purpose": "Game classes, fields and parameter definitions; ProcessEvent wrappers are NOT Blueprint implementations. Runtime Blueprint logic is retrieved separately by prepare_blueprint.",
+  "compatibility_fixes": [
+    "TArray allocator alignment",
+    "AssetRegistry interface UFunction resolution and null validation",
+    "UObject full soft path identity and legacy short-path compatibility",
+    "Paired FMemory identities verified against game code before SDK/hook startup",
+    "Transactional aligned TArray capacity and alias-safe amortized growth",
+    "Engine-owned growable FName append storage",
+    "Weak object serial and unreachable/pending-kill validation"
+  ]
+}

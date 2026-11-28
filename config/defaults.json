@@ -1,0 +1,141 @@
+{
+  "schema_version": 8,
+  "language": "system",
+  "theme_mode": "system",
+  "accent_mode": "system",
+  "accent_color": "#009faa",
+  "auto_inject": false,
+  "game_process_names": [
+    "Backrooms-Win64-Shipping.exe"
+  ],
+  "pipe_name": "\\\\.\\pipe\\SEMOD_Free",
+  "hidden_categories": [],
+  "collapsed_categories": {},
+  "pinned_items": [
+    {
+      "type": "category",
+      "id": "WBP_PlayerOPT"
+    },
+    {
+      "type": "category",
+      "id": "WBP_MAPSELECTION"
+    },
+    {
+      "type": "feature",
+      "id": "WBP_SEMOD_OtherMenu:Button_4"
+    }
+  ],
+  "window": {
+    "width": 1320,
+    "height": 860,
+    "x": null,
+    "y": null,
+    "always_on_top": true,
+    "gaussian_blur": 76
+  },
+  "danger_confirmation": true,
+  "section_order": {
+    "players": [
+      "WBP_PlayerOPT",
+      "WBP_PlayerAtt",
+      "WBP_PlayerLocalition",
+      "WBP_PlayerModels",
+      "WBP_PlayerStart",
+      "WBP_PlayerTracks",
+      "WBP_PlayerPlay",
+      "WBP_PlayerAntiCheat"
+    ],
+    "maps": [
+      "WBP_MAPSELECTION",
+      "WBP_MAPDATA",
+      "WBP_MAPTRANSFORM",
+      "WBP_MAPFUNC",
+      "WBP_AI"
+    ],
+    "actors": [
+      "WBP_SpawnActor",
+      "WBP_SpawnObject",
+      "WBP_ItemOpt",
+      "WBP_UDWeather",
+      "WBP_AMSE"
+    ],
+    "other": [
+      "WBP_SEMOD_OtherMenu",
+      "SEMOD_ServerBrowser"
+    ],
+    "mod_settings": [
+      "WBP_ModSettings",
+      "WBP_ModOPTSettings",
+      "SEMOD_GameControl"
+    ],
+    "openclaw": [
+      "SEMODV3_OpenClaw"
+    ]
+  },
+  "map_order": [
+    "Lobby",
+    "Level0",
+    "TopFloor",
+    "MiddleFloor",
+    "GarageLevel2",
+    "BottomFloor",
+    "Level922",
+    "TheHub",
+    "Pipes",
+    "ElectricalStation",
+    "Office",
+    "Hotel",
+    "Floor3",
+    "BoilerRoom",
+    "LevelFun",
+    "Poolrooms",
+    "LevelRun",
+    "TheEnd",
+    "level94",
+    "AnimatedKingdom",
+    "LightsOut",
+    "Level974",
+    "OceanMap",
+    "OceanMap_Old",
+    "CaveLevel",
+    "Level05",
+    "Level9",
+    "AbandonedBase",
+    "Level10",
+    "level3999",
+    "Level07",
+    "Snackrooms",
+    "LevelDash",
+    "Level188_Expanded",
+    "LevelCheat",
+    "Poolrooms_Expanded",
+    "WaterPark_Level01_P",
+    "WaterPark_Level02_P",
+    "WaterPark_Level03_P",
+    "LevelFun_Expanded",
+    "Zone1_Modified",
+    "Zone2_Modified",
+    "Zone3_Baked",
+    "Zone4",
+    "Level52",
+    "TunnelLevel",
+    "Bunker",
+    "GraffitiLevel",
+    "Grassrooms_Expanded",
+    "ERROR_BAD_LEVEL"
+  ],
+  "hotkeys": {
+    "open_menu": "F4",
+    "destroy_actor": "",
+    "fly": "",
+    "destroy_all_entities": "",
+    "custom": []
+  },
+  "game_window": {
+    "title": "EscapeTheBackrooms",
+    "keyboard_forwarding": false
+  },
+  "runtime_sync": {
+    "interval_seconds": 1.0
+  }
+}
