@@ -1,0 +1,51 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--
+    SEMOD4 parallel-build guard.
+
+    Important: /MP only helps when one CL task has more than one source file.
+    A per-source ObjectFileName such as $(IntDir)%(Filename).obj causes MSBuild
+    to batch ClCompile by unique metadata and can collapse every CL invocation
+    to a single .cpp.  Force /Fo DIRECTORY mode for every source instead.
+
+    MultiToolTask is also enabled as a second parallelism layer.  It lets the
+    VC++ build system schedule CL tasks concurrently if some files still form
+    separate batches because of other metadata.
+  -->
+  <PropertyGroup Condition="'$(MSBuildProjectName)'=='SEMOD4'">
+    <CL_MPCount Condition="'$(CL_MPCount)'==''">8</CL_MPCount>
+    <MultiProcMaxCount Condition="'$(MultiProcMaxCount)'==''">$(CL_MPCount)</MultiProcMaxCount>
+    <UseMultiToolTask>true</UseMultiToolTask>
+    <EnforceProcessCountAcrossBuilds>true</EnforceProcessCountAcrossBuilds>
+  </PropertyGroup>
+
+  <ItemDefinitionGroup Condition="'$(MSBuildProjectName)'=='SEMOD4'">
+    <ClCompile>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <AdditionalOptions>/MP$(CL_MPCount) /FS /Zf %(AdditionalOptions)</AdditionalOptions>
+      <!-- This file is imported after the vcxproj. Never prepend a historical
+           SDK here: it overrides the project and mixes incompatible layouts. -->
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\..\ThirdParty\SDK_20261102;$(MSBuildProjectDirectory)\..\ThirdParty\SDK_20261102\SDK;$(MSBuildProjectDirectory)\..\ThirdParty\MinHook;$(MSBuildProjectDirectory)\..\ThirdParty\Steam;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(MSBuildProjectDirectory)\..\ThirdParty\MinHook;$(MSBuildProjectDirectory)\..\ThirdParty\Steam;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>libMinHook.x64.lib;steam_api64.lib;Dbghelp.lib;Psapi.lib;Winhttp.lib;Bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+
+  <!-- Normalize ALL existing compile items after the vcxproj has been read.
+       This also repairs an older vcxproj that has item-specific /Fo filenames. -->
+  <ItemGroup Condition="'$(MSBuildProjectName)'=='SEMOD4'">
+    <ClCompile Update="@(ClCompile)">
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+  </ItemGroup>
+
+  <!-- Old-project compatibility: make sure newly-added native files are built. -->
+  <ItemGroup Condition="'$(MSBuildProjectName)'=='SEMOD4' and Exists('$(MSBuildProjectDirectory)\MapChangeTransformHook.cpp')">
+    <ClCompile Remove="MapChangeTransformHook.cpp" />
+    <ClCompile Include="MapChangeTransformHook.cpp">
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+  </ItemGroup>
+</Project>

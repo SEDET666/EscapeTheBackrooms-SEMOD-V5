@@ -1,0 +1,8 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(MSBuildProjectName)'=='SEMOD4'">
+    <CL_MPCount Condition="'$(CL_MPCount)'==''">8</CL_MPCount>
+    <MultiProcMaxCount Condition="'$(MultiProcMaxCount)'==''">$(CL_MPCount)</MultiProcMaxCount>
+    <UseMultiToolTask>true</UseMultiToolTask>
+    <EnforceProcessCountAcrossBuilds>true</EnforceProcessCountAcrossBuilds>
+  </PropertyGroup>
+</Project>
